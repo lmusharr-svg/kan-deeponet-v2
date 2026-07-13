@@ -1,0 +1,75 @@
+Anaconda3 version 2024.06
+>>> darcy_mlp_chebyshev_s1_v2  (Sun Jul 12 15:05:28 EDT 2026)
+[train] tag=darcy_mlp_chebyshev_s1 device=cpu
+  Darcy: solved 50/500
+  Darcy: solved 100/500
+  Darcy: solved 150/500
+  Darcy: solved 200/500
+  Darcy: solved 250/500
+  Darcy: solved 300/500
+  Darcy: solved 350/500
+  Darcy: solved 400/500
+  Darcy: solved 450/500
+  Darcy: solved 500/500
+[train] params: 1,279,617 (branch 1,213,312 / trunk 66,304 / embed 0)
+[train] ep    0  train 18.15686  val 5.12390  grid=0  <- saved
+[train] ep    1  train 3.22019  val 2.11007  grid=0  <- saved
+[train] ep    2  train 1.33731  val 0.72739  grid=0  <- saved
+[train] ep    3  train 0.71205  val 0.54708  grid=0  <- saved
+[train] ep    4  train 0.47685  val 0.40395  grid=0  <- saved
+[train] ep    5  train 0.34833  val 0.34589  grid=0  <- saved
+[train] ep    6  train 0.31017  val 0.29239  grid=0  <- saved
+[train] ep    7  train 0.28369  val 0.27273  grid=0  <- saved
+[train] ep    8  train 0.27104  val 0.26989  grid=0  <- saved
+[train] ep    9  train 0.26199  val 0.26027  grid=0  <- saved
+[train] ep   10  train 0.25344  val 0.27376  grid=0
+[train] ep   11  train 0.25382  val 0.24974  grid=0  <- saved
+[train] ep   13  train 0.23956  val 0.24210  grid=0  <- saved
+[train] ep   17  train 0.23390  val 0.23275  grid=0  <- saved
+[train] ep   18  train 0.21906  val 0.22223  grid=0  <- saved
+[train] ep   20  train 0.20835  val 0.21337  grid=0  <- saved
+[train] ep   21  train 0.20148  val 0.21226  grid=0  <- saved
+[train] ep   22  train 0.19586  val 0.20351  grid=0  <- saved
+[train] ep   23  train 0.18909  val 0.20306  grid=0  <- saved
+[train] ep   24  train 0.18705  val 0.19955  grid=0  <- saved
+[train] ep   25  train 0.19034  val 0.19325  grid=0  <- saved
+[train] ep   26  train 0.19377  val 0.19205  grid=0  <- saved
+[train] ep   27  train 0.19302  val 0.18720  grid=0  <- saved
+[train] ep   30  train 0.17967  val 0.18309  grid=0  <- saved
+[train] ep   32  train 0.17273  val 0.18106  grid=0  <- saved
+[train] ep   33  train 0.16587  val 0.17736  grid=0  <- saved
+[train] ep   34  train 0.16258  val 0.17539  grid=0  <- saved
+[train] ep   40  train 0.15995  val 0.17082  grid=0  <- saved
+[train] ep   47  train 0.15375  val 0.16935  grid=0  <- saved
+[train] ep   49  train 0.15247  val 0.16662  grid=0  <- saved
+[train] ep   50  train 0.14708  val 0.17273  grid=0
+[train] ep   53  train 0.14523  val 0.16454  grid=0  <- saved
+[train] ep   60  train 0.14090  val 0.16621  grid=0
+[train] ep   61  train 0.14260  val 0.16376  grid=0  <- saved
+[train] ep   65  train 0.13848  val 0.16360  grid=0  <- saved
+[train] ep   69  train 0.13965  val 0.16322  grid=0  <- saved
+[train] ep   70  train 0.13761  val 0.16386  grid=0
+[train] ep   71  train 0.13656  val 0.16317  grid=0  <- saved
+[train] ep   72  train 0.13608  val 0.16305  grid=0  <- saved
+[train] ep   76  train 0.13595  val 0.16274  grid=0  <- saved
+[train] ep   80  train 0.13521  val 0.16309  grid=0
+[train] ep   84  train 0.13387  val 0.16262  grid=0  <- saved
+[train] ep   85  train 0.13319  val 0.16229  grid=0  <- saved
+[train] ep   90  train 0.13221  val 0.16269  grid=0
+[train] ep  100  train 0.13043  val 0.16256  grid=0
+[train] ep  110  train 0.12947  val 0.16256  grid=0
+[train] early stop at 115 (no val improvement in 30)
+[train] best val 0.16229 @ epoch 85; wall 17s; -> runs/darcy_mlp_chebyshev_s1_v2/best.pt
+  Darcy: solved 50/500
+  Darcy: solved 100/500
+  Darcy: solved 150/500
+  Darcy: solved 200/500
+  Darcy: solved 250/500
+  Darcy: solved 300/500
+  Darcy: solved 350/500
+  Darcy: solved 400/500
+  Darcy: solved 450/500
+  Darcy: solved 500/500
+[eval] darcy_mlp_chebyshev_s1_v2  one-step rel-L2 = 0.1623
+[eval] wrote runs/darcy_mlp_chebyshev_s1_v2/eval.json
+<<< darcy_mlp_chebyshev_s1_v2 done (Sun Jul 12 15:06:09 EDT 2026)

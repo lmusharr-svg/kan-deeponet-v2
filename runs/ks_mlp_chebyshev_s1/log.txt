@@ -1,0 +1,40 @@
+[train] tag=ks_mlp_chebyshev_s1 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1698 train pairs (17 trajs) / 302 test pairs (3 trajs) — no trajectory straddles the split
+[train] params: 255,489 (branch 197,504 / trunk 57,984 / embed 0)
+[train] ep    0  train 0.91184  val 0.94898  grid=0  <- saved
+[train] ep    1  train 0.70440  val 0.87386  grid=0  <- saved
+[train] ep    2  train 0.55542  val 0.83739  grid=0  <- saved
+[train] ep    3  train 0.46980  val 0.80803  grid=0  <- saved
+[train] ep    4  train 0.40198  val 0.78761  grid=0  <- saved
+[train] ep    5  train 0.34318  val 0.76724  grid=0  <- saved
+[train] ep    6  train 0.29311  val 0.76583  grid=0  <- saved
+[train] ep    9  train 0.21149  val 0.76412  grid=0  <- saved
+[train] ep   10  train 0.19834  val 0.76435  grid=0
+[train] ep   11  train 0.18133  val 0.76300  grid=0  <- saved
+[train] ep   18  train 0.11630  val 0.76075  grid=0  <- saved
+[train] ep   20  train 0.10901  val 0.76434  grid=0
+[train] ep   24  train 0.09255  val 0.76038  grid=0  <- saved
+[train] ep   30  train 0.07837  val 0.76193  grid=0
+[train] ep   33  train 0.07545  val 0.76008  grid=0  <- saved
+[train] ep   34  train 0.07441  val 0.75961  grid=0  <- saved
+[train] ep   40  train 0.06656  val 0.76107  grid=0
+[train] ep   45  train 0.06435  val 0.75872  grid=0  <- saved
+[train] ep   46  train 0.06197  val 0.75837  grid=0  <- saved
+[train] ep   50  train 0.06168  val 0.75961  grid=0
+[train] ep   56  train 0.05884  val 0.75824  grid=0  <- saved
+[train] ep   60  train 0.05670  val 0.76115  grid=0
+[train] ep   61  train 0.05172  val 0.75717  grid=0  <- saved
+[train] ep   70  train 0.05283  val 0.75943  grid=0
+[train] ep   73  train 0.05156  val 0.75694  grid=0  <- saved
+[train] ep   80  train 0.04373  val 0.75806  grid=0
+[train] ep   87  train 0.04294  val 0.75690  grid=0  <- saved
+[train] ep   90  train 0.04329  val 0.75629  grid=0  <- saved
+[train] ep   92  train 0.04085  val 0.75582  grid=0  <- saved
+[train] ep   94  train 0.04023  val 0.75472  grid=0  <- saved
+[train] ep  100  train 0.03873  val 0.75624  grid=0
+[train] ep  110  train 0.03687  val 0.75689  grid=0
+[train] ep  120  train 0.03392  val 0.75574  grid=0
+[train] early stop at 124 (no val improvement in 30)
+[train] best val 0.75472 @ epoch 94; wall 15s; -> runs/ks_mlp_chebyshev_s1/best.pt

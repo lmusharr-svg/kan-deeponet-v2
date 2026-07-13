@@ -1,0 +1,70 @@
+Anaconda3 version 2024.06
+>>> l96_kan_fourier_s0  (Sun Jul 12 15:48:01 EDT 2026)
+[train] tag=l96_kan_fourier_s0 device=cpu
+  L96: generating 20 trajectories x 200 steps...
+  L96: 2000 pairs from 20 trajectories
+  [split] group-aware: 1607 train pairs (16 trajs) / 393 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 766,465 (branch 174,976 / trunk 591,488 / embed 0)
+[train] ep    0  train 0.77532  val 0.69315  grid=5  <- saved
+[train] ep    1  train 0.44768  val 0.56543  grid=5  <- saved
+[train] ep    2  train 0.33280  val 0.49535  grid=5  <- saved
+[train] ep    3  train 0.26622  val 0.41228  grid=5  <- saved
+[train] ep    4  train 0.22835  val 0.40437  grid=5  <- saved
+[train] ep    5  train 0.20543  val 0.37694  grid=5  <- saved
+[train] ep    6  train 0.18360  val 0.36151  grid=5  <- saved
+[train] ep    8  train 0.17184  val 0.34954  grid=5  <- saved
+[train] ep    9  train 0.16181  val 0.33810  grid=5  <- saved
+[train] ep   10  train 0.15546  val 0.33878  grid=5
+[train] ep   11  train 0.15270  val 0.33319  grid=5  <- saved
+[train] ep   12  train 0.14735  val 0.32435  grid=5  <- saved
+[train] ep   14  train 0.13508  val 0.31629  grid=5  <- saved
+[train] ep   15  train 0.13002  val 0.31399  grid=5  <- saved
+[train] ep   16  train 0.12755  val 0.31354  grid=5  <- saved
+[train] ep   17  train 0.12448  val 0.30387  grid=5  <- saved
+[train] ep   20  train 0.12645  val 0.30318  grid=5  <- saved
+[train] ep   22  train 0.12087  val 0.29963  grid=5  <- saved
+[train] ep   23  train 0.13181  val 0.29786  grid=5  <- saved
+[train] ep   25  train 0.11462  val 0.29554  grid=5  <- saved
+[train] ep   28  train 0.11728  val 0.29006  grid=5  <- saved
+[train] ep   30  train 0.11296  val 0.29967  grid=5
+[train] ep   34  train 0.09981  val 0.28742  grid=5  <- saved
+[train] ep   35  train 0.09889  val 0.28648  grid=5  <- saved
+[train] ep   36  train 0.09618  val 0.28290  grid=5  <- saved
+[train] ep   40  train 0.10353  val 0.27808  grid=5  <- saved
+[train] ep   42  train 0.08880  val 0.27420  grid=5  <- saved
+[train] ep   49  train 0.08791  val 0.26904  grid=5  <- saved
+[train] ep   50  train 0.08425  val 0.27185  grid=5
+[train] ep   60  train 0.08708  val 0.27498  grid=5
+[train] ep   65  train 0.07559  val 0.26877  grid=5  <- saved
+[train] ep   70  train 0.08444  val 0.26252  grid=5  <- saved
+[train] ep   73  train 0.07960  val 0.26159  grid=5  <- saved
+[train] ep   77  train 0.07919  val 0.26026  grid=5  <- saved
+[train] ep   80  train 0.07615  val 0.26459  grid=5
+[train] ep   90  train 0.06896  val 0.26210  grid=5
+[train] ep   91  train 0.07291  val 0.25884  grid=5  <- saved
+[train] ep   92  train 0.07384  val 0.25832  grid=5  <- saved
+[train] ep   96  train 0.07375  val 0.25798  grid=5  <- saved
+[train] ep   97  train 0.06753  val 0.25282  grid=5  <- saved
+[train] ep  100  train 0.07090  val 0.26129  grid=5
+[train] ep  108  train 0.06280  val 0.24974  grid=5  <- saved
+[train] ep  110  train 0.06785  val 0.25711  grid=5
+[train] ep  120  train 0.05954  val 0.25039  grid=5
+[train] ep  130  train 0.05557  val 0.25453  grid=5
+[train] ep  137  train 0.05485  val 0.24892  grid=5  <- saved
+[train] ep  139  train 0.05217  val 0.24621  grid=5  <- saved
+[train] ep  140  train 0.04833  val 0.24835  grid=5
+    Grid extended to G=10 (n_basis=13)
+[train] ep  150  train 0.12430  val 0.27753  grid=10
+[train] ep  160  train 0.07415  val 0.26440  grid=10
+[train] early stop at 169 (no val improvement in 30)
+[train] best val 0.24621 @ epoch 139; wall 62s; -> runs/l96_kan_fourier_s0/best.pt
+  L96: generating 20 trajectories x 200 steps...
+  L96: 2000 pairs from 20 trajectories
+  [split] group-aware: 1607 train pairs (16 trajs) / 393 test pairs (4 trajs) — no trajectory straddles the split
+[eval] l96_kan_fourier_s0  one-step rel-L2 = 0.2462
+[fig] wrote figs/spacetime_l96_kan_fourier_s0.pdf/.png
+[fig] wrote figs/rollout_error_l96_kan_fourier_s0.pdf/.png
+[fig] wrote figs/spectrum_l96_kan_fourier_s0.pdf/.png
+[eval] l96_kan_fourier_s0  VPT = 0.020 (time units)
+[eval] wrote runs/l96_kan_fourier_s0/eval.json
+<<< l96_kan_fourier_s0 done (Sun Jul 12 15:49:13 EDT 2026)

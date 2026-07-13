@@ -1,0 +1,14 @@
+Anaconda3 version 2024.06
+>>> darcy_kan_none_s1_v2  (Sun Jul 12 14:45:27 EDT 2026)
+[train] tag=darcy_kan_none_s1 device=cpu
+  Darcy: solved 50/500
+  Darcy: solved 100/500
+  Darcy: solved 150/500
+  Darcy: solved 200/500
+  Darcy: solved 250/500
+  Darcy: solved 300/500
+  Darcy: solved 350/500
+  Darcy: solved 400/500
+  Darcy: solved 450/500
+  Darcy: solved 500/500
+[train] params: 626,305 (branch 181,120 / trunk 445,184 / embed 0)

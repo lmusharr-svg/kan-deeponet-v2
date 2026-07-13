@@ -1,0 +1,37 @@
+Anaconda3 version 2024.06
+torch 2.13.0+cpu on CPU
+>>> ks_mlp_fourier_s1  (Sun Jul 12 02:59:45 EDT 2026)
+[train] tag=ks_mlp_fourier_s1 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1613 train pairs (16 trajs) / 387 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 263,681 (branch 197,504 / trunk 66,176 / embed 0)
+[train] ep    0  train 0.91890  val 0.96286  grid=0  <- saved
+[train] ep    1  train 0.72567  val 0.88661  grid=0  <- saved
+[train] ep    2  train 0.58419  val 0.84874  grid=0  <- saved
+[train] ep    3  train 0.48106  val 0.82290  grid=0  <- saved
+[train] ep    4  train 0.39738  val 0.80972  grid=0  <- saved
+[train] ep    5  train 0.34968  val 0.79773  grid=0  <- saved
+[train] ep    6  train 0.30602  val 0.79211  grid=0  <- saved
+[train] ep    7  train 0.26776  val 0.78724  grid=0  <- saved
+[train] ep   10  train 0.19297  val 0.78788  grid=0
+[train] ep   11  train 0.18054  val 0.78633  grid=0  <- saved
+[train] ep   14  train 0.14710  val 0.78330  grid=0  <- saved
+[train] ep   15  train 0.13566  val 0.78243  grid=0  <- saved
+[train] ep   18  train 0.11655  val 0.78146  grid=0  <- saved
+[train] ep   19  train 0.11337  val 0.78139  grid=0  <- saved
+[train] ep   20  train 0.11058  val 0.78738  grid=0
+[train] ep   30  train 0.08569  val 0.79400  grid=0
+[train] ep   40  train 0.07427  val 0.78954  grid=0
+[train] early stop at 49 (no val improvement in 30)
+[train] best val 0.78139 @ epoch 19; wall 5s; -> runs/ks_mlp_fourier_s1/best.pt
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1613 train pairs (16 trajs) / 387 test pairs (4 trajs) — no trajectory straddles the split
+[eval] ks_mlp_fourier_s1  one-step rel-L2 = 0.7814
+[fig] wrote figs/spacetime_ks_mlp_fourier_s1.pdf/.png
+[fig] wrote figs/rollout_error_ks_mlp_fourier_s1.pdf/.png
+[fig] wrote figs/spectrum_ks_mlp_fourier_s1.pdf/.png
+[eval] ks_mlp_fourier_s1  VPT = 0.100 (time units)
+[eval] wrote runs/ks_mlp_fourier_s1/eval.json
+<<< ks_mlp_fourier_s1 done (Sun Jul 12 03:00:19 EDT 2026)

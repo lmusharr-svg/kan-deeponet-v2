@@ -1,0 +1,47 @@
+Anaconda3 version 2024.06
+>>> ks_kan_chebyshev_s0_v2  nskip=2 nsamp=2000 ep=400 ext='--grid_ext 150:10 300:20' (Sun Jul 12 12:56:09 EDT 2026)
+[train] tag=ks_kan_chebyshev_s0 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1607 train pairs (16 trajs) / 393 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 715,265 (branch 197,504 / trunk 517,760 / embed 0)
+[train] ep    0  train 0.89776  val 0.85800  grid=5  <- saved
+[train] ep    1  train 0.47660  val 0.77458  grid=5  <- saved
+[train] ep    2  train 0.34457  val 0.73196  grid=5  <- saved
+[train] ep    3  train 0.25434  val 0.69855  grid=5  <- saved
+[train] ep    4  train 0.21232  val 0.68092  grid=5  <- saved
+[train] ep    5  train 0.19060  val 0.67647  grid=5  <- saved
+[train] ep    6  train 0.18027  val 0.65603  grid=5  <- saved
+[train] ep    7  train 0.16275  val 0.64812  grid=5  <- saved
+[train] ep    8  train 0.15950  val 0.64501  grid=5  <- saved
+[train] ep    9  train 0.14886  val 0.63998  grid=5  <- saved
+[train] ep   10  train 0.13842  val 0.64038  grid=5
+[train] ep   11  train 0.13381  val 0.63321  grid=5  <- saved
+[train] ep   12  train 0.13504  val 0.62882  grid=5  <- saved
+[train] ep   13  train 0.12663  val 0.62580  grid=5  <- saved
+[train] ep   14  train 0.12795  val 0.62551  grid=5  <- saved
+[train] ep   15  train 0.12234  val 0.62075  grid=5  <- saved
+[train] ep   17  train 0.11777  val 0.61865  grid=5  <- saved
+[train] ep   18  train 0.11835  val 0.61671  grid=5  <- saved
+[train] ep   19  train 0.11728  val 0.61481  grid=5  <- saved
+[train] ep   20  train 0.11414  val 0.61639  grid=5
+[train] ep   21  train 0.11098  val 0.61216  grid=5  <- saved
+[train] ep   22  train 0.11871  val 0.61163  grid=5  <- saved
+[train] ep   24  train 0.11459  val 0.60888  grid=5  <- saved
+[train] ep   26  train 0.11411  val 0.60323  grid=5  <- saved
+[train] ep   28  train 0.10344  val 0.60214  grid=5  <- saved
+[train] ep   30  train 0.09951  val 0.61031  grid=5
+[train] ep   32  train 0.10568  val 0.59892  grid=5  <- saved
+[train] ep   37  train 0.09472  val 0.59820  grid=5  <- saved
+[train] ep   38  train 0.10961  val 0.59600  grid=5  <- saved
+[train] ep   40  train 0.09952  val 0.59745  grid=5
+[train] ep   43  train 0.09241  val 0.59563  grid=5  <- saved
+[train] ep   50  train 0.09704  val 0.59956  grid=5
+[train] ep   53  train 0.09132  val 0.59343  grid=5  <- saved
+[train] ep   59  train 0.08588  val 0.59125  grid=5  <- saved
+[train] ep   60  train 0.08794  val 0.59546  grid=5
+[train] ep   70  train 0.08416  val 0.59724  grid=5
+[train] ep   80  train 0.07670  val 0.59322  grid=5
+[train] early stop at 89 (no val improvement in 30)
+[train] best val 0.59125 @ epoch 59; wall 130s; -> runs/ks_kan_chebyshev_s0_v2/best.pt
+    Grid extended to G=20 (n_basis=23)

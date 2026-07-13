@@ -1,0 +1,6 @@
+{
+  "tag": "ks_mlp_fourier_s1",
+  "onestep_rel_l2": 0.7630580067634583,
+  "valid_prediction_time": 0.03,
+  "rollout_steps": 400
+}

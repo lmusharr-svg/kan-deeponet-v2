@@ -1,0 +1,23 @@
+[train] tag=burgers_kan_fourier_s0 device=cpu
+[train] params: 788,993 (branch 197,504 / trunk 591,488 / embed 0)
+[train] ep    0  train 1.34947  val 0.98789  grid=5  <- saved
+[train] ep    1  train 0.90740  val 0.83770  grid=5  <- saved
+[train] ep    2  train 0.75812  val 0.72382  grid=5  <- saved
+[train] ep    3  train 0.65019  val 0.62739  grid=5  <- saved
+[train] ep    4  train 0.57689  val 0.55536  grid=5  <- saved
+[train] ep    5  train 0.52249  val 0.50082  grid=5  <- saved
+[train] ep    6  train 0.49282  val 0.47631  grid=5  <- saved
+[train] ep    7  train 0.46999  val 0.46465  grid=5  <- saved
+[train] ep    8  train 0.44655  val 0.45176  grid=5  <- saved
+[train] ep    9  train 0.43572  val 0.43767  grid=5  <- saved
+[train] ep   10  train 0.42116  val 0.42871  grid=5  <- saved
+[train] ep   11  train 0.40948  val 0.41731  grid=5  <- saved
+[train] ep   12  train 0.39996  val 0.40866  grid=5  <- saved
+[train] ep   13  train 0.39144  val 0.40157  grid=5  <- saved
+[train] ep   14  train 0.38397  val 0.39427  grid=5  <- saved
+[train] ep   15  train 0.37881  val 0.38795  grid=5  <- saved
+[train] ep   16  train 0.37516  val 0.38435  grid=5  <- saved
+[train] ep   17  train 0.37124  val 0.38317  grid=5  <- saved
+[train] ep   18  train 0.36942  val 0.38289  grid=5  <- saved
+[train] ep   19  train 0.36862  val 0.38280  grid=5  <- saved
+[train] best val 0.38280 @ epoch 19; wall 1817s; -> runs/burgers_kan_fourier_s0/best.pt

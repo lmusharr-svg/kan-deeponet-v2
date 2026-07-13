@@ -1,0 +1,95 @@
+Anaconda3 version 2024.06
+>>> darcy_mlp_none_s1_v2  (Sun Jul 12 15:04:29 EDT 2026)
+[train] tag=darcy_mlp_none_s1 device=cpu
+  Darcy: solved 50/500
+  Darcy: solved 100/500
+  Darcy: solved 150/500
+  Darcy: solved 200/500
+  Darcy: solved 250/500
+  Darcy: solved 300/500
+  Darcy: solved 350/500
+  Darcy: solved 400/500
+  Darcy: solved 450/500
+  Darcy: solved 500/500
+[train] params: 1,263,233 (branch 1,213,312 / trunk 49,920 / embed 0)
+[train] ep    0  train 17.99959  val 5.87622  grid=0  <- saved
+[train] ep    1  train 2.89878  val 1.26894  grid=0  <- saved
+[train] ep    2  train 0.69387  val 0.57911  grid=0  <- saved
+[train] ep    3  train 0.48162  val 0.50529  grid=0  <- saved
+[train] ep    4  train 0.35563  val 0.27463  grid=0  <- saved
+[train] ep    5  train 0.25928  val 0.25010  grid=0  <- saved
+[train] ep    7  train 0.24089  val 0.23884  grid=0  <- saved
+[train] ep   10  train 0.23403  val 0.23219  grid=0  <- saved
+[train] ep   11  train 0.22993  val 0.22955  grid=0  <- saved
+[train] ep   15  train 0.22978  val 0.22632  grid=0  <- saved
+[train] ep   16  train 0.21552  val 0.22440  grid=0  <- saved
+[train] ep   18  train 0.21242  val 0.22012  grid=0  <- saved
+[train] ep   19  train 0.21662  val 0.21979  grid=0  <- saved
+[train] ep   20  train 0.22737  val 0.22103  grid=0
+[train] ep   24  train 0.21913  val 0.21699  grid=0  <- saved
+[train] ep   29  train 0.20826  val 0.21342  grid=0  <- saved
+[train] ep   30  train 0.21562  val 0.21513  grid=0
+[train] ep   33  train 0.20567  val 0.20431  grid=0  <- saved
+[train] ep   36  train 0.20424  val 0.20112  grid=0  <- saved
+[train] ep   39  train 0.18948  val 0.19842  grid=0  <- saved
+[train] ep   40  train 0.18167  val 0.24369  grid=0
+[train] ep   49  train 0.17365  val 0.19516  grid=0  <- saved
+[train] ep   50  train 0.17133  val 0.19517  grid=0
+[train] ep   52  train 0.17334  val 0.19375  grid=0  <- saved
+[train] ep   53  train 0.16999  val 0.18820  grid=0  <- saved
+[train] ep   54  train 0.16707  val 0.18773  grid=0  <- saved
+[train] ep   57  train 0.17634  val 0.18758  grid=0  <- saved
+[train] ep   60  train 0.17926  val 0.18935  grid=0
+[train] ep   64  train 0.16382  val 0.18756  grid=0  <- saved
+[train] ep   65  train 0.16538  val 0.18720  grid=0  <- saved
+[train] ep   68  train 0.16397  val 0.18515  grid=0  <- saved
+[train] ep   70  train 0.16428  val 0.18600  grid=0
+[train] ep   73  train 0.16064  val 0.18428  grid=0  <- saved
+[train] ep   75  train 0.15988  val 0.18404  grid=0  <- saved
+[train] ep   77  train 0.15973  val 0.18379  grid=0  <- saved
+[train] ep   79  train 0.15918  val 0.18368  grid=0  <- saved
+[train] ep   80  train 0.15923  val 0.18432  grid=0
+[train] ep   81  train 0.15888  val 0.18320  grid=0  <- saved
+[train] ep   85  train 0.15716  val 0.18305  grid=0  <- saved
+[train] ep   86  train 0.15707  val 0.18277  grid=0  <- saved
+[train] ep   90  train 0.15618  val 0.18311  grid=0
+[train] ep   92  train 0.15593  val 0.18201  grid=0  <- saved
+[train] ep   93  train 0.15558  val 0.18175  grid=0  <- saved
+[train] ep   99  train 0.15430  val 0.18150  grid=0  <- saved
+[train] ep  100  train 0.15402  val 0.18160  grid=0
+[train] ep  101  train 0.15393  val 0.18131  grid=0  <- saved
+[train] ep  103  train 0.15377  val 0.18126  grid=0  <- saved
+[train] ep  104  train 0.15351  val 0.18112  grid=0  <- saved
+[train] ep  106  train 0.15313  val 0.18108  grid=0  <- saved
+[train] ep  107  train 0.15299  val 0.18098  grid=0  <- saved
+[train] ep  108  train 0.15288  val 0.18078  grid=0  <- saved
+[train] ep  110  train 0.15262  val 0.18077  grid=0  <- saved
+[train] ep  111  train 0.15246  val 0.18048  grid=0  <- saved
+[train] ep  116  train 0.15188  val 0.18026  grid=0  <- saved
+[train] ep  117  train 0.15182  val 0.18026  grid=0  <- saved
+[train] ep  119  train 0.15158  val 0.18022  grid=0  <- saved
+[train] ep  120  train 0.15148  val 0.18022  grid=0  <- saved
+[train] ep  121  train 0.15143  val 0.18005  grid=0  <- saved
+[train] ep  123  train 0.15125  val 0.18003  grid=0  <- saved
+[train] ep  124  train 0.15120  val 0.17996  grid=0  <- saved
+[train] ep  126  train 0.15109  val 0.17992  grid=0  <- saved
+[train] ep  127  train 0.15102  val 0.17985  grid=0  <- saved
+[train] ep  129  train 0.15091  val 0.17977  grid=0  <- saved
+[train] ep  130  train 0.15086  val 0.17981  grid=0
+[train] ep  131  train 0.15083  val 0.17968  grid=0  <- saved
+[train] ep  135  train 0.15069  val 0.17964  grid=0  <- saved
+[train] ep  140  train 0.15060  val 0.17965  grid=0
+[train] best val 0.17964 @ epoch 135; wall 12s; -> runs/darcy_mlp_none_s1_v2/best.pt
+  Darcy: solved 50/500
+  Darcy: solved 100/500
+  Darcy: solved 150/500
+  Darcy: solved 200/500
+  Darcy: solved 250/500
+  Darcy: solved 300/500
+  Darcy: solved 350/500
+  Darcy: solved 400/500
+  Darcy: solved 450/500
+  Darcy: solved 500/500
+[eval] darcy_mlp_none_s1_v2  one-step rel-L2 = 0.1796
+[eval] wrote runs/darcy_mlp_none_s1_v2/eval.json
+<<< darcy_mlp_none_s1_v2 done (Sun Jul 12 15:06:06 EDT 2026)

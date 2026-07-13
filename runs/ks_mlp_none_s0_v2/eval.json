@@ -1,0 +1,6 @@
+{
+  "tag": "ks_mlp_none_s0_v2",
+  "onestep_rel_l2": 0.9080299735069275,
+  "valid_prediction_time": 0.02,
+  "rollout_steps": 400
+}

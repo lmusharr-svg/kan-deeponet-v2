@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/lustre/isaac24/proj/UTK0420/lamisa/kan-deeponet-v2/train.py", line 19, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'

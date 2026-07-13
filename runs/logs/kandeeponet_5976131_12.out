@@ -1,0 +1,33 @@
+Anaconda3 version 2024.06
+torch 2.13.0+cpu on CPU
+>>> ks_kan_fourier_s0  (Sun Jul 12 03:01:34 EDT 2026)
+[train] tag=ks_kan_fourier_s0 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 788,993 (branch 197,504 / trunk 591,488 / embed 0)
+[train] ep    0  train 0.72173  val 0.86125  grid=5  <- saved
+[train] ep    1  train 0.38196  val 0.82259  grid=5  <- saved
+[train] ep    2  train 0.26593  val 0.82105  grid=5  <- saved
+[train] ep    3  train 0.22070  val 0.80409  grid=5  <- saved
+[train] ep    5  train 0.17735  val 0.80129  grid=5  <- saved
+[train] ep    6  train 0.17091  val 0.79607  grid=5  <- saved
+[train] ep    7  train 0.15939  val 0.79396  grid=5  <- saved
+[train] ep   10  train 0.12939  val 0.79655  grid=5
+[train] ep   12  train 0.12442  val 0.79337  grid=5  <- saved
+[train] ep   16  train 0.11330  val 0.79224  grid=5  <- saved
+[train] ep   20  train 0.11355  val 0.80158  grid=5
+[train] ep   30  train 0.09714  val 0.80468  grid=5
+[train] ep   40  train 0.08066  val 0.80972  grid=5
+[train] early stop at 46 (no val improvement in 30)
+[train] best val 0.79224 @ epoch 16; wall 25s; -> runs/ks_kan_fourier_s0/best.pt
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[eval] ks_kan_fourier_s0  one-step rel-L2 = 0.7922
+[fig] wrote figs/spacetime_ks_kan_fourier_s0.pdf/.png
+[fig] wrote figs/rollout_error_ks_kan_fourier_s0.pdf/.png
+[fig] wrote figs/spectrum_ks_kan_fourier_s0.pdf/.png
+[eval] ks_kan_fourier_s0  VPT = 0.100 (time units)
+[eval] wrote runs/ks_kan_fourier_s0/eval.json
+<<< ks_kan_fourier_s0 done (Sun Jul 12 03:02:44 EDT 2026)

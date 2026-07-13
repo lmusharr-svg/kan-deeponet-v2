@@ -1,0 +1,1178 @@
+[st] tag=burgers_kan_fourier_s0 device=cpu
+  burgers-st: 25/4000
+  burgers-st: 50/4000
+  burgers-st: 75/4000
+  burgers-st: 100/4000
+  burgers-st: 125/4000
+  burgers-st: 150/4000
+  burgers-st: 175/4000
+  burgers-st: 200/4000
+  burgers-st: 225/4000
+  burgers-st: 250/4000
+  burgers-st: 275/4000
+  burgers-st: 300/4000
+  burgers-st: 325/4000
+  burgers-st: 350/4000
+  burgers-st: 375/4000
+  burgers-st: 400/4000
+  burgers-st: 425/4000
+  burgers-st: 450/4000
+  burgers-st: 475/4000
+  burgers-st: 500/4000
+  burgers-st: 525/4000
+  burgers-st: 550/4000
+  burgers-st: 575/4000
+  burgers-st: 600/4000
+  burgers-st: 625/4000
+  burgers-st: 650/4000
+  burgers-st: 675/4000
+  burgers-st: 700/4000
+  burgers-st: 725/4000
+  burgers-st: 750/4000
+  burgers-st: 775/4000
+  burgers-st: 800/4000
+  burgers-st: 825/4000
+  burgers-st: 850/4000
+  burgers-st: 875/4000
+  burgers-st: 900/4000
+  burgers-st: 925/4000
+  burgers-st: 950/4000
+  burgers-st: 975/4000
+  burgers-st: 1000/4000
+  burgers-st: 1025/4000
+  burgers-st: 1050/4000
+  burgers-st: 1075/4000
+  burgers-st: 1100/4000
+  burgers-st: 1125/4000
+  burgers-st: 1150/4000
+  burgers-st: 1175/4000
+  burgers-st: 1200/4000
+  burgers-st: 1225/4000
+  burgers-st: 1250/4000
+  burgers-st: 1275/4000
+  burgers-st: 1300/4000
+  burgers-st: 1325/4000
+  burgers-st: 1350/4000
+  burgers-st: 1375/4000
+  burgers-st: 1400/4000
+  burgers-st: 1425/4000
+  burgers-st: 1450/4000
+  burgers-st: 1475/4000
+  burgers-st: 1500/4000
+  burgers-st: 1525/4000
+  burgers-st: 1550/4000
+  burgers-st: 1575/4000
+  burgers-st: 1600/4000
+  burgers-st: 1625/4000
+  burgers-st: 1650/4000
+  burgers-st: 1675/4000
+  burgers-st: 1700/4000
+  burgers-st: 1725/4000
+  burgers-st: 1750/4000
+  burgers-st: 1775/4000
+  burgers-st: 1800/4000
+  burgers-st: 1825/4000
+  burgers-st: 1850/4000
+  burgers-st: 1875/4000
+  burgers-st: 1900/4000
+  burgers-st: 1925/4000
+  burgers-st: 1950/4000
+  burgers-st: 1975/4000
+  burgers-st: 2000/4000
+  burgers-st: 2025/4000
+  burgers-st: 2050/4000
+  burgers-st: 2075/4000
+  burgers-st: 2100/4000
+  burgers-st: 2125/4000
+  burgers-st: 2150/4000
+  burgers-st: 2175/4000
+  burgers-st: 2200/4000
+  burgers-st: 2225/4000
+  burgers-st: 2250/4000
+  burgers-st: 2275/4000
+  burgers-st: 2300/4000
+  burgers-st: 2325/4000
+  burgers-st: 2350/4000
+  burgers-st: 2375/4000
+  burgers-st: 2400/4000
+  burgers-st: 2425/4000
+  burgers-st: 2450/4000
+  burgers-st: 2475/4000
+  burgers-st: 2500/4000
+  burgers-st: 2525/4000
+  burgers-st: 2550/4000
+  burgers-st: 2575/4000
+  burgers-st: 2600/4000
+  burgers-st: 2625/4000
+  burgers-st: 2650/4000
+  burgers-st: 2675/4000
+  burgers-st: 2700/4000
+  burgers-st: 2725/4000
+  burgers-st: 2750/4000
+  burgers-st: 2775/4000
+  burgers-st: 2800/4000
+  burgers-st: 2825/4000
+  burgers-st: 2850/4000
+  burgers-st: 2875/4000
+  burgers-st: 2900/4000
+  burgers-st: 2925/4000
+  burgers-st: 2950/4000
+  burgers-st: 2975/4000
+  burgers-st: 3000/4000
+  burgers-st: 3025/4000
+  burgers-st: 3050/4000
+  burgers-st: 3075/4000
+  burgers-st: 3100/4000
+  burgers-st: 3125/4000
+  burgers-st: 3150/4000
+  burgers-st: 3175/4000
+  burgers-st: 3200/4000
+  burgers-st: 3225/4000
+  burgers-st: 3250/4000
+  burgers-st: 3275/4000
+  burgers-st: 3300/4000
+  burgers-st: 3325/4000
+  burgers-st: 3350/4000
+  burgers-st: 3375/4000
+  burgers-st: 3400/4000
+  burgers-st: 3425/4000
+  burgers-st: 3450/4000
+  burgers-st: 3475/4000
+  burgers-st: 3500/4000
+  burgers-st: 3525/4000
+  burgers-st: 3550/4000
+  burgers-st: 3575/4000
+  burgers-st: 3600/4000
+  burgers-st: 3625/4000
+  burgers-st: 3650/4000
+  burgers-st: 3675/4000
+  burgers-st: 3700/4000
+  burgers-st: 3725/4000
+  burgers-st: 3750/4000
+  burgers-st: 3775/4000
+  burgers-st: 3800/4000
+  burgers-st: 3825/4000
+  burgers-st: 3850/4000
+  burgers-st: 3875/4000
+  burgers-st: 3900/4000
+  burgers-st: 3925/4000
+  burgers-st: 3950/4000
+  burgers-st: 3975/4000
+  burgers-st: 4000/4000
+[st] params total=757,633 (branch 181,120 trunk 576,512 embed 0)
+[st] ep    0 train 0.6964 val 0.5501 grid=6  <-
+[st] ep    1 train 0.5147 val 0.4866 grid=6  <-
+[st] ep    2 train 0.4686 val 0.4815 grid=6  <-
+[st] ep    3 train 0.4418 val 0.4351 grid=6  <-
+[st] ep    5 train 0.4159 val 0.4231 grid=6  <-
+[st] ep    6 train 0.4110 val 0.4151 grid=6  <-
+[st] ep    7 train 0.3895 val 0.3882 grid=6  <-
+[st] ep    9 train 0.3773 val 0.3666 grid=6  <-
+[st] ep   12 train 0.3406 val 0.3654 grid=6  <-
+[st] ep   14 train 0.3301 val 0.3425 grid=6  <-
+[st] ep   15 train 0.3254 val 0.3243 grid=6  <-
+[st] ep   17 train 0.3134 val 0.3213 grid=6  <-
+[st] ep   19 train 0.3060 val 0.3187 grid=6  <-
+[st] ep   20 train 0.2995 val 0.3039 grid=6  <-
+[st] ep   25 train 0.3012 val 0.2914 grid=6  <-
+[st] ep   28 train 0.2861 val 0.2836 grid=6  <-
+[st] ep   34 train 0.2690 val 0.2794 grid=6  <-
+[st] ep   40 train 0.2671 val 0.2788 grid=6  <-
+[st] ep   41 train 0.2636 val 0.2747 grid=6  <-
+[st] ep   43 train 0.2661 val 0.2729 grid=6  <-
+[st] ep   44 train 0.2525 val 0.2636 grid=6  <-
+[st] ep   46 train 0.2495 val 0.2544 grid=6  <-
+[st] ep   55 train 0.2510 val 0.2535 grid=6  <-
+[st] ep   60 train 0.2436 val 0.2630 grid=6
+[st] ep   63 train 0.2349 val 0.2488 grid=6  <-
+[st] ep   70 train 0.2302 val 0.2483 grid=6  <-
+[st] ep   72 train 0.2263 val 0.2475 grid=6  <-
+[st] ep   75 train 0.2336 val 0.2344 grid=6  <-
+[st] ep   80 train 0.2243 val 0.2482 grid=6
+[st] ep   98 train 0.2155 val 0.2208 grid=6  <-
+[st] ep  100 train 0.1991 val 0.2268 grid=6
+[st] ep  105 train 0.2146 val 0.2175 grid=6  <-
+[st] ep  120 train 0.2038 val 0.2296 grid=6
+[st] ep  121 train 0.1903 val 0.2145 grid=6  <-
+[st] ep  122 train 0.1863 val 0.2119 grid=6  <-
+[st] ep  128 train 0.1840 val 0.2101 grid=6  <-
+[st] ep  133 train 0.1853 val 0.2050 grid=6  <-
+[st] ep  135 train 0.1837 val 0.2034 grid=6  <-
+[st] ep  137 train 0.1764 val 0.2012 grid=6  <-
+[st] ep  140 train 0.1777 val 0.2038 grid=6
+[st] ep  149 train 0.1811 val 0.2011 grid=6  <-
+[st] ep  151 train 0.1710 val 0.1969 grid=6  <-
+[st] ep  154 train 0.1676 val 0.1896 grid=6  <-
+[st] ep  160 train 0.1641 val 0.1940 grid=6
+[st] ep  164 train 0.1640 val 0.1878 grid=6  <-
+[st] ep  168 train 0.1566 val 0.1868 grid=6  <-
+[st] ep  171 train 0.1554 val 0.1848 grid=6  <-
+[st] ep  173 train 0.1501 val 0.1832 grid=6  <-
+[st] ep  178 train 0.1493 val 0.1790 grid=6  <-
+[st] ep  180 train 0.1490 val 0.1834 grid=6
+[st] ep  187 train 0.1468 val 0.1783 grid=6  <-
+[st] ep  188 train 0.1453 val 0.1774 grid=6  <-
+[st] ep  192 train 0.1440 val 0.1755 grid=6  <-
+[st] ep  193 train 0.1371 val 0.1737 grid=6  <-
+[st] ep  200 train 0.1388 val 0.1755 grid=6
+[st] ep  202 train 0.1363 val 0.1728 grid=6  <-
+[st] ep  205 train 0.1355 val 0.1714 grid=6  <-
+[st] ep  209 train 0.1342 val 0.1704 grid=6  <-
+[st] ep  210 train 0.1313 val 0.1699 grid=6  <-
+[st] ep  211 train 0.1297 val 0.1678 grid=6  <-
+[st] ep  212 train 0.1279 val 0.1672 grid=6  <-
+[st] ep  213 train 0.1272 val 0.1671 grid=6  <-
+[st] ep  217 train 0.1275 val 0.1670 grid=6  <-
+[st] ep  218 train 0.1259 val 0.1669 grid=6  <-
+[st] ep  220 train 0.1270 val 0.1681 grid=6
+[st] ep  222 train 0.1257 val 0.1661 grid=6  <-
+[st] ep  224 train 0.1241 val 0.1646 grid=6  <-
+[st] ep  227 train 0.1245 val 0.1639 grid=6  <-
+[st] ep  229 train 0.1235 val 0.1637 grid=6  <-
+[st] ep  230 train 0.1214 val 0.1630 grid=6  <-
+[st] ep  234 train 0.1207 val 0.1628 grid=6  <-
+[st] ep  235 train 0.1199 val 0.1626 grid=6  <-
+[st] ep  236 train 0.1194 val 0.1617 grid=6  <-
+[st] ep  240 train 0.1188 val 0.1620 grid=6
+[st] ep  241 train 0.1181 val 0.1616 grid=6  <-
+[st] ep  242 train 0.1183 val 0.1611 grid=6  <-
+[st] ep  243 train 0.1172 val 0.1607 grid=6  <-
+[st] ep  247 train 0.1166 val 0.1605 grid=6  <-
+[st] ep  248 train 0.1163 val 0.1600 grid=6  <-
+[st] ep  251 train 0.1155 val 0.1598 grid=6  <-
+[st] ep  253 train 0.1149 val 0.1597 grid=6  <-
+[st] ep  254 train 0.1147 val 0.1593 grid=6  <-
+[st] ep  257 train 0.1141 val 0.1590 grid=6  <-
+[st] ep  258 train 0.1138 val 0.1589 grid=6  <-
+[st] ep  259 train 0.1136 val 0.1588 grid=6  <-
+[st] ep  260 train 0.1134 val 0.1586 grid=6  <-
+[st] ep  262 train 0.1130 val 0.1583 grid=6  <-
+[st] ep  264 train 0.1126 val 0.1582 grid=6  <-
+[st] ep  267 train 0.1121 val 0.1581 grid=6  <-
+[st] ep  269 train 0.1119 val 0.1580 grid=6  <-
+[st] ep  270 train 0.1117 val 0.1579 grid=6  <-
+[st] ep  271 train 0.1115 val 0.1579 grid=6  <-
+[st] ep  272 train 0.1114 val 0.1577 grid=6  <-
+[st] ep  273 train 0.1113 val 0.1577 grid=6  <-
+[st] ep  274 train 0.1111 val 0.1575 grid=6  <-
+[st] ep  277 train 0.1107 val 0.1575 grid=6  <-
+[st] ep  278 train 0.1106 val 0.1573 grid=6  <-
+[st] ep  280 train 0.1104 val 0.1573 grid=6  <-
+[st] ep  282 train 0.1102 val 0.1572 grid=6  <-
+[st] ep  284 train 0.1100 val 0.1572 grid=6  <-
+[st] ep  286 train 0.1099 val 0.1572 grid=6  <-
+[st] ep  287 train 0.1098 val 0.1571 grid=6  <-
+[st] ep  288 train 0.1098 val 0.1571 grid=6  <-
+[st] ep  290 train 0.1096 val 0.1571 grid=6  <-
+[st] ep  291 train 0.1096 val 0.1571 grid=6  <-
+[st] ep  292 train 0.1095 val 0.1571 grid=6  <-
+[st] ep  293 train 0.1095 val 0.1571 grid=6  <-
+[st] ep  295 train 0.1094 val 0.1571 grid=6  <-
+[st] ep  296 train 0.1094 val 0.1571 grid=6  <-
+[st] ep  297 train 0.1094 val 0.1571 grid=6  <-
+[st] ep  298 train 0.1094 val 0.1571 grid=6  <-
+[st] best val 0.1571 -> runs_st/burgers_kan_fourier_s0/best.pt
+[st] tag=burgers_mlp_fourier_s0 device=cpu
+  burgers-st: 25/4000
+  burgers-st: 50/4000
+  burgers-st: 75/4000
+  burgers-st: 100/4000
+  burgers-st: 125/4000
+  burgers-st: 150/4000
+  burgers-st: 175/4000
+  burgers-st: 200/4000
+  burgers-st: 225/4000
+  burgers-st: 250/4000
+  burgers-st: 275/4000
+  burgers-st: 300/4000
+  burgers-st: 325/4000
+  burgers-st: 350/4000
+  burgers-st: 375/4000
+  burgers-st: 400/4000
+  burgers-st: 425/4000
+  burgers-st: 450/4000
+  burgers-st: 475/4000
+  burgers-st: 500/4000
+  burgers-st: 525/4000
+  burgers-st: 550/4000
+  burgers-st: 575/4000
+  burgers-st: 600/4000
+  burgers-st: 625/4000
+  burgers-st: 650/4000
+  burgers-st: 675/4000
+  burgers-st: 700/4000
+  burgers-st: 725/4000
+  burgers-st: 750/4000
+  burgers-st: 775/4000
+  burgers-st: 800/4000
+  burgers-st: 825/4000
+  burgers-st: 850/4000
+  burgers-st: 875/4000
+  burgers-st: 900/4000
+  burgers-st: 925/4000
+  burgers-st: 950/4000
+  burgers-st: 975/4000
+  burgers-st: 1000/4000
+  burgers-st: 1025/4000
+  burgers-st: 1050/4000
+  burgers-st: 1075/4000
+  burgers-st: 1100/4000
+  burgers-st: 1125/4000
+  burgers-st: 1150/4000
+  burgers-st: 1175/4000
+  burgers-st: 1200/4000
+  burgers-st: 1225/4000
+  burgers-st: 1250/4000
+  burgers-st: 1275/4000
+  burgers-st: 1300/4000
+  burgers-st: 1325/4000
+  burgers-st: 1350/4000
+  burgers-st: 1375/4000
+  burgers-st: 1400/4000
+  burgers-st: 1425/4000
+  burgers-st: 1450/4000
+  burgers-st: 1475/4000
+  burgers-st: 1500/4000
+  burgers-st: 1525/4000
+  burgers-st: 1550/4000
+  burgers-st: 1575/4000
+  burgers-st: 1600/4000
+  burgers-st: 1625/4000
+  burgers-st: 1650/4000
+  burgers-st: 1675/4000
+  burgers-st: 1700/4000
+  burgers-st: 1725/4000
+  burgers-st: 1750/4000
+  burgers-st: 1775/4000
+  burgers-st: 1800/4000
+  burgers-st: 1825/4000
+  burgers-st: 1850/4000
+  burgers-st: 1875/4000
+  burgers-st: 1900/4000
+  burgers-st: 1925/4000
+  burgers-st: 1950/4000
+  burgers-st: 1975/4000
+  burgers-st: 2000/4000
+  burgers-st: 2025/4000
+  burgers-st: 2050/4000
+  burgers-st: 2075/4000
+  burgers-st: 2100/4000
+  burgers-st: 2125/4000
+  burgers-st: 2150/4000
+  burgers-st: 2175/4000
+  burgers-st: 2200/4000
+  burgers-st: 2225/4000
+  burgers-st: 2250/4000
+  burgers-st: 2275/4000
+  burgers-st: 2300/4000
+  burgers-st: 2325/4000
+  burgers-st: 2350/4000
+  burgers-st: 2375/4000
+  burgers-st: 2400/4000
+  burgers-st: 2425/4000
+  burgers-st: 2450/4000
+  burgers-st: 2475/4000
+  burgers-st: 2500/4000
+  burgers-st: 2525/4000
+  burgers-st: 2550/4000
+  burgers-st: 2575/4000
+  burgers-st: 2600/4000
+  burgers-st: 2625/4000
+  burgers-st: 2650/4000
+  burgers-st: 2675/4000
+  burgers-st: 2700/4000
+  burgers-st: 2725/4000
+  burgers-st: 2750/4000
+  burgers-st: 2775/4000
+  burgers-st: 2800/4000
+  burgers-st: 2825/4000
+  burgers-st: 2850/4000
+  burgers-st: 2875/4000
+  burgers-st: 2900/4000
+  burgers-st: 2925/4000
+  burgers-st: 2950/4000
+  burgers-st: 2975/4000
+  burgers-st: 3000/4000
+  burgers-st: 3025/4000
+  burgers-st: 3050/4000
+  burgers-st: 3075/4000
+  burgers-st: 3100/4000
+  burgers-st: 3125/4000
+  burgers-st: 3150/4000
+  burgers-st: 3175/4000
+  burgers-st: 3200/4000
+  burgers-st: 3225/4000
+  burgers-st: 3250/4000
+  burgers-st: 3275/4000
+  burgers-st: 3300/4000
+  burgers-st: 3325/4000
+  burgers-st: 3350/4000
+  burgers-st: 3375/4000
+  burgers-st: 3400/4000
+  burgers-st: 3425/4000
+  burgers-st: 3450/4000
+  burgers-st: 3475/4000
+  burgers-st: 3500/4000
+  burgers-st: 3525/4000
+  burgers-st: 3550/4000
+  burgers-st: 3575/4000
+  burgers-st: 3600/4000
+  burgers-st: 3625/4000
+  burgers-st: 3650/4000
+  burgers-st: 3675/4000
+  burgers-st: 3700/4000
+  burgers-st: 3725/4000
+  burgers-st: 3750/4000
+  burgers-st: 3775/4000
+  burgers-st: 3800/4000
+  burgers-st: 3825/4000
+  burgers-st: 3850/4000
+  burgers-st: 3875/4000
+  burgers-st: 3900/4000
+  burgers-st: 3925/4000
+  burgers-st: 3950/4000
+  burgers-st: 3975/4000
+  burgers-st: 4000/4000
+[st] params total=239,233 (branch 181,120 trunk 58,112 embed 0)
+[st] ep    0 train 0.8746 val 0.7096 grid=0  <-
+[st] ep    1 train 0.6589 val 0.6257 grid=0  <-
+[st] ep    2 train 0.5747 val 0.5472 grid=0  <-
+[st] ep    3 train 0.5304 val 0.5104 grid=0  <-
+[st] ep    4 train 0.4999 val 0.4977 grid=0  <-
+[st] ep    5 train 0.4784 val 0.4639 grid=0  <-
+[st] ep    6 train 0.4536 val 0.4448 grid=0  <-
+[st] ep    7 train 0.4374 val 0.4325 grid=0  <-
+[st] ep    8 train 0.4251 val 0.4244 grid=0  <-
+[st] ep    9 train 0.4146 val 0.4052 grid=0  <-
+[st] ep   10 train 0.3959 val 0.3931 grid=0  <-
+[st] ep   11 train 0.3828 val 0.3864 grid=0  <-
+[st] ep   12 train 0.3764 val 0.3680 grid=0  <-
+[st] ep   13 train 0.3557 val 0.3567 grid=0  <-
+[st] ep   14 train 0.3478 val 0.3429 grid=0  <-
+[st] ep   15 train 0.3363 val 0.3416 grid=0  <-
+[st] ep   16 train 0.3321 val 0.3286 grid=0  <-
+[st] ep   17 train 0.3220 val 0.3249 grid=0  <-
+[st] ep   18 train 0.3146 val 0.3193 grid=0  <-
+[st] ep   19 train 0.3088 val 0.3110 grid=0  <-
+[st] ep   20 train 0.2969 val 0.3037 grid=0  <-
+[st] ep   21 train 0.2907 val 0.3005 grid=0  <-
+[st] ep   22 train 0.2876 val 0.2856 grid=0  <-
+[st] ep   23 train 0.2772 val 0.2789 grid=0  <-
+[st] ep   24 train 0.2701 val 0.2761 grid=0  <-
+[st] ep   25 train 0.2660 val 0.2717 grid=0  <-
+[st] ep   26 train 0.2600 val 0.2642 grid=0  <-
+[st] ep   27 train 0.2555 val 0.2573 grid=0  <-
+[st] ep   29 train 0.2463 val 0.2513 grid=0  <-
+[st] ep   32 train 0.2374 val 0.2426 grid=0  <-
+[st] ep   33 train 0.2287 val 0.2400 grid=0  <-
+[st] ep   34 train 0.2274 val 0.2388 grid=0  <-
+[st] ep   36 train 0.2224 val 0.2289 grid=0  <-
+[st] ep   39 train 0.2134 val 0.2279 grid=0  <-
+[st] ep   40 train 0.2108 val 0.2239 grid=0  <-
+[st] ep   43 train 0.2053 val 0.2234 grid=0  <-
+[st] ep   44 train 0.2044 val 0.2183 grid=0  <-
+[st] ep   46 train 0.2022 val 0.2158 grid=0  <-
+[st] ep   47 train 0.1982 val 0.2123 grid=0  <-
+[st] ep   49 train 0.1943 val 0.2093 grid=0  <-
+[st] ep   53 train 0.1878 val 0.2070 grid=0  <-
+[st] ep   54 train 0.1879 val 0.2061 grid=0  <-
+[st] ep   55 train 0.1855 val 0.2032 grid=0  <-
+[st] ep   58 train 0.1857 val 0.2024 grid=0  <-
+[st] ep   59 train 0.1825 val 0.2013 grid=0  <-
+[st] ep   60 train 0.1811 val 0.1998 grid=0  <-
+[st] ep   62 train 0.1788 val 0.1985 grid=0  <-
+[st] ep   63 train 0.1799 val 0.1978 grid=0  <-
+[st] ep   64 train 0.1773 val 0.1974 grid=0  <-
+[st] ep   65 train 0.1764 val 0.1953 grid=0  <-
+[st] ep   67 train 0.1741 val 0.1941 grid=0  <-
+[st] ep   68 train 0.1721 val 0.1913 grid=0  <-
+[st] ep   74 train 0.1686 val 0.1896 grid=0  <-
+[st] ep   75 train 0.1682 val 0.1878 grid=0  <-
+[st] ep   78 train 0.1660 val 0.1868 grid=0  <-
+[st] ep   80 train 0.1608 val 0.1843 grid=0  <-
+[st] ep   84 train 0.1596 val 0.1824 grid=0  <-
+[st] ep   86 train 0.1569 val 0.1815 grid=0  <-
+[st] ep   88 train 0.1558 val 0.1794 grid=0  <-
+[st] ep   94 train 0.1509 val 0.1764 grid=0  <-
+[st] ep   98 train 0.1488 val 0.1741 grid=0  <-
+[st] ep  100 train 0.1495 val 0.1766 grid=0
+[st] ep  101 train 0.1460 val 0.1740 grid=0  <-
+[st] ep  105 train 0.1444 val 0.1718 grid=0  <-
+[st] ep  111 train 0.1417 val 0.1714 grid=0  <-
+[st] ep  112 train 0.1407 val 0.1704 grid=0  <-
+[st] ep  115 train 0.1401 val 0.1691 grid=0  <-
+[st] ep  118 train 0.1369 val 0.1687 grid=0  <-
+[st] ep  119 train 0.1374 val 0.1667 grid=0  <-
+[st] ep  120 train 0.1364 val 0.1686 grid=0
+[st] ep  124 train 0.1348 val 0.1654 grid=0  <-
+[st] ep  125 train 0.1342 val 0.1637 grid=0  <-
+[st] ep  130 train 0.1331 val 0.1635 grid=0  <-
+[st] ep  131 train 0.1307 val 0.1630 grid=0  <-
+[st] ep  137 train 0.1285 val 0.1614 grid=0  <-
+[st] ep  140 train 0.1275 val 0.1612 grid=0  <-
+[st] ep  141 train 0.1275 val 0.1600 grid=0  <-
+[st] ep  144 train 0.1260 val 0.1597 grid=0  <-
+[st] ep  146 train 0.1247 val 0.1578 grid=0  <-
+[st] ep  153 train 0.1213 val 0.1569 grid=0  <-
+[st] ep  155 train 0.1209 val 0.1560 grid=0  <-
+[st] ep  156 train 0.1202 val 0.1553 grid=0  <-
+[st] ep  160 train 0.1200 val 0.1567 grid=0
+[st] ep  162 train 0.1177 val 0.1549 grid=0  <-
+[st] ep  164 train 0.1175 val 0.1541 grid=0  <-
+[st] ep  168 train 0.1160 val 0.1533 grid=0  <-
+[st] ep  170 train 0.1144 val 0.1528 grid=0  <-
+[st] ep  171 train 0.1142 val 0.1521 grid=0  <-
+[st] ep  177 train 0.1119 val 0.1520 grid=0  <-
+[st] ep  178 train 0.1112 val 0.1519 grid=0  <-
+[st] ep  179 train 0.1108 val 0.1504 grid=0  <-
+[st] ep  180 train 0.1108 val 0.1508 grid=0
+[st] ep  183 train 0.1101 val 0.1501 grid=0  <-
+[st] ep  186 train 0.1083 val 0.1496 grid=0  <-
+[st] ep  187 train 0.1079 val 0.1495 grid=0  <-
+[st] ep  190 train 0.1070 val 0.1491 grid=0  <-
+[st] ep  193 train 0.1063 val 0.1478 grid=0  <-
+[st] ep  197 train 0.1050 val 0.1474 grid=0  <-
+[st] ep  199 train 0.1041 val 0.1472 grid=0  <-
+[st] ep  200 train 0.1037 val 0.1478 grid=0
+[st] ep  201 train 0.1036 val 0.1471 grid=0  <-
+[st] ep  203 train 0.1027 val 0.1465 grid=0  <-
+[st] ep  205 train 0.1025 val 0.1465 grid=0  <-
+[st] ep  206 train 0.1019 val 0.1458 grid=0  <-
+[st] ep  210 train 0.1010 val 0.1455 grid=0  <-
+[st] ep  213 train 0.0998 val 0.1453 grid=0  <-
+[st] ep  214 train 0.0997 val 0.1446 grid=0  <-
+[st] ep  219 train 0.0983 val 0.1444 grid=0  <-
+[st] ep  220 train 0.0982 val 0.1443 grid=0  <-
+[st] ep  222 train 0.0975 val 0.1438 grid=0  <-
+[st] ep  223 train 0.0971 val 0.1438 grid=0  <-
+[st] ep  224 train 0.0971 val 0.1436 grid=0  <-
+[st] ep  228 train 0.0960 val 0.1433 grid=0  <-
+[st] ep  230 train 0.0956 val 0.1433 grid=0  <-
+[st] ep  232 train 0.0952 val 0.1427 grid=0  <-
+[st] ep  236 train 0.0945 val 0.1423 grid=0  <-
+[st] ep  240 train 0.0936 val 0.1428 grid=0
+[st] ep  242 train 0.0932 val 0.1421 grid=0  <-
+[st] ep  243 train 0.0931 val 0.1420 grid=0  <-
+[st] ep  244 train 0.0929 val 0.1420 grid=0  <-
+[st] ep  245 train 0.0928 val 0.1420 grid=0  <-
+[st] ep  247 train 0.0925 val 0.1418 grid=0  <-
+[st] ep  252 train 0.0917 val 0.1416 grid=0  <-
+[st] ep  254 train 0.0914 val 0.1415 grid=0  <-
+[st] ep  255 train 0.0913 val 0.1413 grid=0  <-
+[st] ep  259 train 0.0908 val 0.1412 grid=0  <-
+[st] ep  260 train 0.0906 val 0.1413 grid=0
+[st] ep  261 train 0.0905 val 0.1411 grid=0  <-
+[st] ep  262 train 0.0904 val 0.1411 grid=0  <-
+[st] ep  263 train 0.0903 val 0.1411 grid=0  <-
+[st] ep  264 train 0.0901 val 0.1410 grid=0  <-
+[st] ep  265 train 0.0901 val 0.1410 grid=0  <-
+[st] ep  267 train 0.0898 val 0.1410 grid=0  <-
+[st] ep  269 train 0.0897 val 0.1410 grid=0  <-
+[st] ep  270 train 0.0896 val 0.1408 grid=0  <-
+[st] ep  271 train 0.0895 val 0.1408 grid=0  <-
+[st] ep  273 train 0.0893 val 0.1407 grid=0  <-
+[st] ep  276 train 0.0891 val 0.1407 grid=0  <-
+[st] ep  279 train 0.0889 val 0.1407 grid=0  <-
+[st] ep  280 train 0.0888 val 0.1407 grid=0  <-
+[st] ep  281 train 0.0888 val 0.1406 grid=0  <-
+[st] ep  282 train 0.0887 val 0.1406 grid=0  <-
+[st] ep  283 train 0.0887 val 0.1406 grid=0  <-
+[st] ep  284 train 0.0886 val 0.1405 grid=0  <-
+[st] best val 0.1405 -> runs_st/burgers_mlp_fourier_s0/best.pt
+[fig] wrote figs/fedonet_burgers.pdf/.png  (KAN 18.7%, MLP 17.2%)
+[st] tag=ks_kan_fourier_s0 device=cpu
+  ks-st: 25/4000
+  ks-st: 50/4000
+  ks-st: 75/4000
+  ks-st: 100/4000
+  ks-st: 125/4000
+  ks-st: 150/4000
+  ks-st: 175/4000
+  ks-st: 200/4000
+  ks-st: 225/4000
+  ks-st: 250/4000
+  ks-st: 275/4000
+  ks-st: 300/4000
+  ks-st: 325/4000
+  ks-st: 350/4000
+  ks-st: 375/4000
+  ks-st: 400/4000
+  ks-st: 425/4000
+  ks-st: 450/4000
+  ks-st: 475/4000
+  ks-st: 500/4000
+  ks-st: 525/4000
+  ks-st: 550/4000
+  ks-st: 575/4000
+  ks-st: 600/4000
+  ks-st: 625/4000
+  ks-st: 650/4000
+  ks-st: 675/4000
+  ks-st: 700/4000
+  ks-st: 725/4000
+  ks-st: 750/4000
+  ks-st: 775/4000
+  ks-st: 800/4000
+  ks-st: 825/4000
+  ks-st: 850/4000
+  ks-st: 875/4000
+  ks-st: 900/4000
+  ks-st: 925/4000
+  ks-st: 950/4000
+  ks-st: 975/4000
+  ks-st: 1000/4000
+  ks-st: 1025/4000
+  ks-st: 1050/4000
+  ks-st: 1075/4000
+  ks-st: 1100/4000
+  ks-st: 1125/4000
+  ks-st: 1150/4000
+  ks-st: 1175/4000
+  ks-st: 1200/4000
+  ks-st: 1225/4000
+  ks-st: 1250/4000
+  ks-st: 1275/4000
+  ks-st: 1300/4000
+  ks-st: 1325/4000
+  ks-st: 1350/4000
+  ks-st: 1375/4000
+  ks-st: 1400/4000
+  ks-st: 1425/4000
+  ks-st: 1450/4000
+  ks-st: 1475/4000
+  ks-st: 1500/4000
+  ks-st: 1525/4000
+  ks-st: 1550/4000
+  ks-st: 1575/4000
+  ks-st: 1600/4000
+  ks-st: 1625/4000
+  ks-st: 1650/4000
+  ks-st: 1675/4000
+  ks-st: 1700/4000
+  ks-st: 1725/4000
+  ks-st: 1750/4000
+  ks-st: 1775/4000
+  ks-st: 1800/4000
+  ks-st: 1825/4000
+  ks-st: 1850/4000
+  ks-st: 1875/4000
+  ks-st: 1900/4000
+  ks-st: 1925/4000
+  ks-st: 1950/4000
+  ks-st: 1975/4000
+  ks-st: 2000/4000
+  ks-st: 2025/4000
+  ks-st: 2050/4000
+  ks-st: 2075/4000
+  ks-st: 2100/4000
+  ks-st: 2125/4000
+  ks-st: 2150/4000
+  ks-st: 2175/4000
+  ks-st: 2200/4000
+  ks-st: 2225/4000
+  ks-st: 2250/4000
+  ks-st: 2275/4000
+  ks-st: 2300/4000
+  ks-st: 2325/4000
+  ks-st: 2350/4000
+  ks-st: 2375/4000
+  ks-st: 2400/4000
+  ks-st: 2425/4000
+  ks-st: 2450/4000
+  ks-st: 2475/4000
+  ks-st: 2500/4000
+  ks-st: 2525/4000
+  ks-st: 2550/4000
+  ks-st: 2575/4000
+  ks-st: 2600/4000
+  ks-st: 2625/4000
+  ks-st: 2650/4000
+  ks-st: 2675/4000
+  ks-st: 2700/4000
+  ks-st: 2725/4000
+  ks-st: 2750/4000
+  ks-st: 2775/4000
+  ks-st: 2800/4000
+  ks-st: 2825/4000
+  ks-st: 2850/4000
+  ks-st: 2875/4000
+  ks-st: 2900/4000
+  ks-st: 2925/4000
+  ks-st: 2950/4000
+  ks-st: 2975/4000
+  ks-st: 3000/4000
+  ks-st: 3025/4000
+  ks-st: 3050/4000
+  ks-st: 3075/4000
+  ks-st: 3100/4000
+  ks-st: 3125/4000
+  ks-st: 3150/4000
+  ks-st: 3175/4000
+  ks-st: 3200/4000
+  ks-st: 3225/4000
+  ks-st: 3250/4000
+  ks-st: 3275/4000
+  ks-st: 3300/4000
+  ks-st: 3325/4000
+  ks-st: 3350/4000
+  ks-st: 3375/4000
+  ks-st: 3400/4000
+  ks-st: 3425/4000
+  ks-st: 3450/4000
+  ks-st: 3475/4000
+  ks-st: 3500/4000
+  ks-st: 3525/4000
+  ks-st: 3550/4000
+  ks-st: 3575/4000
+  ks-st: 3600/4000
+  ks-st: 3625/4000
+  ks-st: 3650/4000
+  ks-st: 3675/4000
+  ks-st: 3700/4000
+  ks-st: 3725/4000
+  ks-st: 3750/4000
+  ks-st: 3775/4000
+  ks-st: 3800/4000
+  ks-st: 3825/4000
+  ks-st: 3850/4000
+  ks-st: 3875/4000
+  ks-st: 3900/4000
+  ks-st: 3925/4000
+  ks-st: 3950/4000
+  ks-st: 3975/4000
+  ks-st: 4000/4000
+[st] params total=757,633 (branch 181,120 trunk 576,512 embed 0)
+[st] ep    0 train 0.7216 val 0.5708 grid=6  <-
+[st] ep    1 train 0.5027 val 0.4786 grid=6  <-
+[st] ep    2 train 0.4269 val 0.3916 grid=6  <-
+[st] ep    3 train 0.3561 val 0.3576 grid=6  <-
+[st] ep    4 train 0.3251 val 0.3326 grid=6  <-
+[st] ep    5 train 0.2938 val 0.3076 grid=6  <-
+[st] ep    6 train 0.2848 val 0.2838 grid=6  <-
+[st] ep    7 train 0.2679 val 0.2704 grid=6  <-
+[st] ep    8 train 0.2544 val 0.2681 grid=6  <-
+[st] ep    9 train 0.2589 val 0.2537 grid=6  <-
+[st] ep   11 train 0.2477 val 0.2446 grid=6  <-
+[st] ep   12 train 0.2273 val 0.2333 grid=6  <-
+[st] ep   13 train 0.2268 val 0.2266 grid=6  <-
+[st] ep   14 train 0.2221 val 0.2212 grid=6  <-
+[st] ep   17 train 0.2105 val 0.2174 grid=6  <-
+[st] ep   18 train 0.2008 val 0.2107 grid=6  <-
+[st] ep   20 train 0.2011 val 0.2130 grid=6
+[st] ep   22 train 0.1915 val 0.2056 grid=6  <-
+[st] ep   27 train 0.1929 val 0.2009 grid=6  <-
+[st] ep   29 train 0.1910 val 0.1933 grid=6  <-
+[st] ep   32 train 0.1886 val 0.1876 grid=6  <-
+[st] ep   34 train 0.1821 val 0.1872 grid=6  <-
+[st] ep   38 train 0.1817 val 0.1797 grid=6  <-
+[st] ep   40 train 0.1721 val 0.1703 grid=6  <-
+[st] ep   59 train 0.1720 val 0.1686 grid=6  <-
+[st] ep   60 train 0.1575 val 0.2007 grid=6
+[st] ep   62 train 0.1640 val 0.1680 grid=6  <-
+[st] ep   64 train 0.1586 val 0.1679 grid=6  <-
+[st] ep   65 train 0.1495 val 0.1554 grid=6  <-
+[st] ep   79 train 0.1483 val 0.1539 grid=6  <-
+[st] ep   80 train 0.1432 val 0.1530 grid=6  <-
+[st] ep   83 train 0.1416 val 0.1495 grid=6  <-
+[st] ep   93 train 0.1437 val 0.1493 grid=6  <-
+[st] ep   99 train 0.1435 val 0.1450 grid=6  <-
+[st] ep  100 train 0.1349 val 0.1347 grid=6  <-
+[st] ep  120 train 0.1246 val 0.1441 grid=6
+[st] ep  124 train 0.1211 val 0.1319 grid=6  <-
+[st] ep  127 train 0.1172 val 0.1308 grid=6  <-
+[st] ep  130 train 0.1158 val 0.1267 grid=6  <-
+[st] ep  139 train 0.1082 val 0.1188 grid=6  <-
+[st] ep  140 train 0.1060 val 0.1291 grid=6
+[st] ep  143 train 0.1030 val 0.1136 grid=6  <-
+[st] ep  150 train 0.1011 val 0.1130 grid=6  <-
+[st] ep  155 train 0.1019 val 0.1115 grid=6  <-
+[st] ep  159 train 0.1003 val 0.1078 grid=6  <-
+[st] ep  160 train 0.0937 val 0.1171 grid=6
+[st] ep  163 train 0.0962 val 0.1054 grid=6  <-
+[st] ep  167 train 0.0935 val 0.1024 grid=6  <-
+[st] ep  169 train 0.0897 val 0.0997 grid=6  <-
+[st] ep  180 train 0.0850 val 0.1089 grid=6
+[st] ep  181 train 0.0912 val 0.0997 grid=6  <-
+[st] ep  182 train 0.0814 val 0.0963 grid=6  <-
+[st] ep  185 train 0.0833 val 0.0934 grid=6  <-
+[st] ep  190 train 0.0802 val 0.0928 grid=6  <-
+[st] ep  192 train 0.0788 val 0.0925 grid=6  <-
+[st] ep  194 train 0.0761 val 0.0919 grid=6  <-
+[st] ep  197 train 0.0783 val 0.0914 grid=6  <-
+[st] ep  198 train 0.0749 val 0.0890 grid=6  <-
+[st] ep  199 train 0.0748 val 0.0883 grid=6  <-
+[st] ep  200 train 0.0758 val 0.0941 grid=6
+[st] ep  201 train 0.0749 val 0.0856 grid=6  <-
+[st] ep  210 train 0.0689 val 0.0851 grid=6  <-
+[st] ep  211 train 0.0680 val 0.0836 grid=6  <-
+[st] ep  214 train 0.0682 val 0.0833 grid=6  <-
+[st] ep  218 train 0.0667 val 0.0809 grid=6  <-
+[st] ep  220 train 0.0665 val 0.0812 grid=6
+[st] ep  221 train 0.0642 val 0.0808 grid=6  <-
+[st] ep  224 train 0.0628 val 0.0794 grid=6  <-
+[st] ep  227 train 0.0614 val 0.0783 grid=6  <-
+[st] ep  231 train 0.0611 val 0.0780 grid=6  <-
+[st] ep  232 train 0.0601 val 0.0772 grid=6  <-
+[st] ep  235 train 0.0597 val 0.0769 grid=6  <-
+[st] ep  236 train 0.0598 val 0.0766 grid=6  <-
+[st] ep  238 train 0.0585 val 0.0758 grid=6  <-
+[st] ep  240 train 0.0577 val 0.0754 grid=6  <-
+[st] ep  245 train 0.0582 val 0.0748 grid=6  <-
+[st] ep  246 train 0.0568 val 0.0743 grid=6  <-
+[st] ep  248 train 0.0562 val 0.0740 grid=6  <-
+[st] ep  252 train 0.0561 val 0.0739 grid=6  <-
+[st] ep  253 train 0.0560 val 0.0736 grid=6  <-
+[st] ep  254 train 0.0553 val 0.0733 grid=6  <-
+[st] ep  255 train 0.0552 val 0.0733 grid=6  <-
+[st] ep  256 train 0.0551 val 0.0729 grid=6  <-
+[st] ep  257 train 0.0547 val 0.0727 grid=6  <-
+[st] ep  258 train 0.0545 val 0.0725 grid=6  <-
+[st] ep  260 train 0.0543 val 0.0726 grid=6
+[st] ep  261 train 0.0541 val 0.0722 grid=6  <-
+[st] ep  263 train 0.0539 val 0.0722 grid=6  <-
+[st] ep  264 train 0.0537 val 0.0720 grid=6  <-
+[st] ep  265 train 0.0536 val 0.0717 grid=6  <-
+[st] ep  268 train 0.0533 val 0.0716 grid=6  <-
+[st] ep  269 train 0.0531 val 0.0715 grid=6  <-
+[st] ep  270 train 0.0530 val 0.0714 grid=6  <-
+[st] ep  271 train 0.0529 val 0.0714 grid=6  <-
+[st] ep  272 train 0.0528 val 0.0714 grid=6  <-
+[st] ep  273 train 0.0527 val 0.0713 grid=6  <-
+[st] ep  274 train 0.0526 val 0.0712 grid=6  <-
+[st] ep  275 train 0.0525 val 0.0711 grid=6  <-
+[st] ep  276 train 0.0524 val 0.0711 grid=6  <-
+[st] ep  277 train 0.0524 val 0.0710 grid=6  <-
+[st] ep  278 train 0.0523 val 0.0710 grid=6  <-
+[st] ep  279 train 0.0522 val 0.0709 grid=6  <-
+[st] ep  280 train 0.0521 val 0.0709 grid=6  <-
+[st] ep  281 train 0.0521 val 0.0708 grid=6  <-
+[st] ep  282 train 0.0520 val 0.0708 grid=6  <-
+[st] ep  283 train 0.0519 val 0.0707 grid=6  <-
+[st] ep  284 train 0.0519 val 0.0706 grid=6  <-
+[st] ep  285 train 0.0518 val 0.0706 grid=6  <-
+[st] ep  287 train 0.0517 val 0.0706 grid=6  <-
+[st] ep  290 train 0.0516 val 0.0706 grid=6  <-
+[st] ep  291 train 0.0515 val 0.0705 grid=6  <-
+[st] ep  292 train 0.0515 val 0.0705 grid=6  <-
+[st] ep  294 train 0.0515 val 0.0705 grid=6  <-
+[st] ep  295 train 0.0514 val 0.0705 grid=6  <-
+[st] ep  296 train 0.0514 val 0.0705 grid=6  <-
+[st] ep  298 train 0.0514 val 0.0705 grid=6  <-
+[st] ep  299 train 0.0514 val 0.0705 grid=6  <-
+[st] best val 0.0705 -> runs_st/ks_kan_fourier_s0/best.pt
+[st] tag=ks_mlp_fourier_s0 device=cpu
+  ks-st: 25/4000
+  ks-st: 50/4000
+  ks-st: 75/4000
+  ks-st: 100/4000
+  ks-st: 125/4000
+  ks-st: 150/4000
+  ks-st: 175/4000
+  ks-st: 200/4000
+  ks-st: 225/4000
+  ks-st: 250/4000
+  ks-st: 275/4000
+  ks-st: 300/4000
+  ks-st: 325/4000
+  ks-st: 350/4000
+  ks-st: 375/4000
+  ks-st: 400/4000
+  ks-st: 425/4000
+  ks-st: 450/4000
+  ks-st: 475/4000
+  ks-st: 500/4000
+  ks-st: 525/4000
+  ks-st: 550/4000
+  ks-st: 575/4000
+  ks-st: 600/4000
+  ks-st: 625/4000
+  ks-st: 650/4000
+  ks-st: 675/4000
+  ks-st: 700/4000
+  ks-st: 725/4000
+  ks-st: 750/4000
+  ks-st: 775/4000
+  ks-st: 800/4000
+  ks-st: 825/4000
+  ks-st: 850/4000
+  ks-st: 875/4000
+  ks-st: 900/4000
+  ks-st: 925/4000
+  ks-st: 950/4000
+  ks-st: 975/4000
+  ks-st: 1000/4000
+  ks-st: 1025/4000
+  ks-st: 1050/4000
+  ks-st: 1075/4000
+  ks-st: 1100/4000
+  ks-st: 1125/4000
+  ks-st: 1150/4000
+  ks-st: 1175/4000
+  ks-st: 1200/4000
+  ks-st: 1225/4000
+  ks-st: 1250/4000
+  ks-st: 1275/4000
+  ks-st: 1300/4000
+  ks-st: 1325/4000
+  ks-st: 1350/4000
+  ks-st: 1375/4000
+  ks-st: 1400/4000
+  ks-st: 1425/4000
+  ks-st: 1450/4000
+  ks-st: 1475/4000
+  ks-st: 1500/4000
+  ks-st: 1525/4000
+  ks-st: 1550/4000
+  ks-st: 1575/4000
+  ks-st: 1600/4000
+  ks-st: 1625/4000
+  ks-st: 1650/4000
+  ks-st: 1675/4000
+  ks-st: 1700/4000
+  ks-st: 1725/4000
+  ks-st: 1750/4000
+  ks-st: 1775/4000
+  ks-st: 1800/4000
+  ks-st: 1825/4000
+  ks-st: 1850/4000
+  ks-st: 1875/4000
+  ks-st: 1900/4000
+  ks-st: 1925/4000
+  ks-st: 1950/4000
+  ks-st: 1975/4000
+  ks-st: 2000/4000
+  ks-st: 2025/4000
+  ks-st: 2050/4000
+  ks-st: 2075/4000
+  ks-st: 2100/4000
+  ks-st: 2125/4000
+  ks-st: 2150/4000
+  ks-st: 2175/4000
+  ks-st: 2200/4000
+  ks-st: 2225/4000
+  ks-st: 2250/4000
+  ks-st: 2275/4000
+  ks-st: 2300/4000
+  ks-st: 2325/4000
+  ks-st: 2350/4000
+  ks-st: 2375/4000
+  ks-st: 2400/4000
+  ks-st: 2425/4000
+  ks-st: 2450/4000
+  ks-st: 2475/4000
+  ks-st: 2500/4000
+  ks-st: 2525/4000
+  ks-st: 2550/4000
+  ks-st: 2575/4000
+  ks-st: 2600/4000
+  ks-st: 2625/4000
+  ks-st: 2650/4000
+  ks-st: 2675/4000
+  ks-st: 2700/4000
+  ks-st: 2725/4000
+  ks-st: 2750/4000
+  ks-st: 2775/4000
+  ks-st: 2800/4000
+  ks-st: 2825/4000
+  ks-st: 2850/4000
+  ks-st: 2875/4000
+  ks-st: 2900/4000
+  ks-st: 2925/4000
+  ks-st: 2950/4000
+  ks-st: 2975/4000
+  ks-st: 3000/4000
+  ks-st: 3025/4000
+  ks-st: 3050/4000
+  ks-st: 3075/4000
+  ks-st: 3100/4000
+  ks-st: 3125/4000
+  ks-st: 3150/4000
+  ks-st: 3175/4000
+  ks-st: 3200/4000
+  ks-st: 3225/4000
+  ks-st: 3250/4000
+  ks-st: 3275/4000
+  ks-st: 3300/4000
+  ks-st: 3325/4000
+  ks-st: 3350/4000
+  ks-st: 3375/4000
+  ks-st: 3400/4000
+  ks-st: 3425/4000
+  ks-st: 3450/4000
+  ks-st: 3475/4000
+  ks-st: 3500/4000
+  ks-st: 3525/4000
+  ks-st: 3550/4000
+  ks-st: 3575/4000
+  ks-st: 3600/4000
+  ks-st: 3625/4000
+  ks-st: 3650/4000
+  ks-st: 3675/4000
+  ks-st: 3700/4000
+  ks-st: 3725/4000
+  ks-st: 3750/4000
+  ks-st: 3775/4000
+  ks-st: 3800/4000
+  ks-st: 3825/4000
+  ks-st: 3850/4000
+  ks-st: 3875/4000
+  ks-st: 3900/4000
+  ks-st: 3925/4000
+  ks-st: 3950/4000
+  ks-st: 3975/4000
+  ks-st: 4000/4000
+[st] params total=239,233 (branch 181,120 trunk 58,112 embed 0)
+[st] ep    0 train 0.9360 val 0.8786 grid=0  <-
+[st] ep    1 train 0.8082 val 0.7584 grid=0  <-
+[st] ep    2 train 0.6816 val 0.6400 grid=0  <-
+[st] ep    3 train 0.6146 val 0.5950 grid=0  <-
+[st] ep    4 train 0.5759 val 0.5697 grid=0  <-
+[st] ep    5 train 0.5488 val 0.5346 grid=0  <-
+[st] ep    6 train 0.5039 val 0.4867 grid=0  <-
+[st] ep    7 train 0.4478 val 0.4536 grid=0  <-
+[st] ep    8 train 0.4109 val 0.4057 grid=0  <-
+[st] ep    9 train 0.3890 val 0.3857 grid=0  <-
+[st] ep   10 train 0.3775 val 0.3792 grid=0  <-
+[st] ep   11 train 0.3618 val 0.3743 grid=0  <-
+[st] ep   12 train 0.3453 val 0.3415 grid=0  <-
+[st] ep   13 train 0.3212 val 0.3135 grid=0  <-
+[st] ep   14 train 0.2981 val 0.2947 grid=0  <-
+[st] ep   15 train 0.2778 val 0.2803 grid=0  <-
+[st] ep   16 train 0.2653 val 0.2609 grid=0  <-
+[st] ep   17 train 0.2544 val 0.2525 grid=0  <-
+[st] ep   18 train 0.2396 val 0.2436 grid=0  <-
+[st] ep   19 train 0.2339 val 0.2345 grid=0  <-
+[st] ep   20 train 0.2268 val 0.2299 grid=0  <-
+[st] ep   21 train 0.2171 val 0.2258 grid=0  <-
+[st] ep   22 train 0.2124 val 0.2242 grid=0  <-
+[st] ep   23 train 0.2095 val 0.2134 grid=0  <-
+[st] ep   24 train 0.2031 val 0.2118 grid=0  <-
+[st] ep   25 train 0.1982 val 0.2058 grid=0  <-
+[st] ep   26 train 0.1942 val 0.1996 grid=0  <-
+[st] ep   28 train 0.1902 val 0.1936 grid=0  <-
+[st] ep   29 train 0.1818 val 0.1917 grid=0  <-
+[st] ep   30 train 0.1801 val 0.1895 grid=0  <-
+[st] ep   31 train 0.1801 val 0.1860 grid=0  <-
+[st] ep   32 train 0.1747 val 0.1742 grid=0  <-
+[st] ep   35 train 0.1640 val 0.1679 grid=0  <-
+[st] ep   37 train 0.1569 val 0.1671 grid=0  <-
+[st] ep   38 train 0.1536 val 0.1610 grid=0  <-
+[st] ep   39 train 0.1512 val 0.1607 grid=0  <-
+[st] ep   40 train 0.1478 val 0.1554 grid=0  <-
+[st] ep   42 train 0.1444 val 0.1494 grid=0  <-
+[st] ep   43 train 0.1434 val 0.1490 grid=0  <-
+[st] ep   45 train 0.1387 val 0.1456 grid=0  <-
+[st] ep   46 train 0.1341 val 0.1409 grid=0  <-
+[st] ep   48 train 0.1338 val 0.1389 grid=0  <-
+[st] ep   50 train 0.1297 val 0.1374 grid=0  <-
+[st] ep   51 train 0.1273 val 0.1373 grid=0  <-
+[st] ep   53 train 0.1267 val 0.1355 grid=0  <-
+[st] ep   57 train 0.1231 val 0.1293 grid=0  <-
+[st] ep   58 train 0.1189 val 0.1269 grid=0  <-
+[st] ep   59 train 0.1218 val 0.1264 grid=0  <-
+[st] ep   60 train 0.1197 val 0.1297 grid=0
+[st] ep   63 train 0.1191 val 0.1223 grid=0  <-
+[st] ep   68 train 0.1129 val 0.1204 grid=0  <-
+[st] ep   69 train 0.1120 val 0.1190 grid=0  <-
+[st] ep   71 train 0.1084 val 0.1181 grid=0  <-
+[st] ep   76 train 0.1065 val 0.1180 grid=0  <-
+[st] ep   77 train 0.1040 val 0.1160 grid=0  <-
+[st] ep   79 train 0.1003 val 0.1133 grid=0  <-
+[st] ep   80 train 0.0996 val 0.1153 grid=0
+[st] ep   81 train 0.0998 val 0.1117 grid=0  <-
+[st] ep   82 train 0.0991 val 0.1116 grid=0  <-
+[st] ep   83 train 0.1005 val 0.1087 grid=0  <-
+[st] ep   84 train 0.0976 val 0.1067 grid=0  <-
+[st] ep   87 train 0.0957 val 0.1061 grid=0  <-
+[st] ep   91 train 0.0943 val 0.1038 grid=0  <-
+[st] ep   95 train 0.0904 val 0.1025 grid=0  <-
+[st] ep   96 train 0.0891 val 0.1020 grid=0  <-
+[st] ep   98 train 0.0901 val 0.1014 grid=0  <-
+[st] ep  100 train 0.0902 val 0.1009 grid=0  <-
+[st] ep  104 train 0.0865 val 0.0993 grid=0  <-
+[st] ep  105 train 0.0858 val 0.0987 grid=0  <-
+[st] ep  106 train 0.0835 val 0.0959 grid=0  <-
+[st] ep  115 train 0.0808 val 0.0951 grid=0  <-
+[st] ep  117 train 0.0793 val 0.0928 grid=0  <-
+[st] ep  119 train 0.0805 val 0.0912 grid=0  <-
+[st] ep  120 train 0.0768 val 0.0922 grid=0
+[st] ep  122 train 0.0775 val 0.0907 grid=0  <-
+[st] ep  123 train 0.0780 val 0.0897 grid=0  <-
+[st] ep  127 train 0.0753 val 0.0885 grid=0  <-
+[st] ep  128 train 0.0756 val 0.0879 grid=0  <-
+[st] ep  134 train 0.0727 val 0.0858 grid=0  <-
+[st] ep  135 train 0.0718 val 0.0857 grid=0  <-
+[st] ep  137 train 0.0725 val 0.0841 grid=0  <-
+[st] ep  140 train 0.0699 val 0.0833 grid=0  <-
+[st] ep  143 train 0.0682 val 0.0830 grid=0  <-
+[st] ep  146 train 0.0672 val 0.0816 grid=0  <-
+[st] ep  147 train 0.0672 val 0.0805 grid=0  <-
+[st] ep  154 train 0.0649 val 0.0793 grid=0  <-
+[st] ep  159 train 0.0618 val 0.0782 grid=0  <-
+[st] ep  160 train 0.0628 val 0.0788 grid=0
+[st] ep  162 train 0.0625 val 0.0778 grid=0  <-
+[st] ep  164 train 0.0608 val 0.0771 grid=0  <-
+[st] ep  170 train 0.0599 val 0.0745 grid=0  <-
+[st] ep  172 train 0.0582 val 0.0744 grid=0  <-
+[st] ep  176 train 0.0575 val 0.0742 grid=0  <-
+[st] ep  177 train 0.0577 val 0.0723 grid=0  <-
+[st] ep  180 train 0.0565 val 0.0736 grid=0
+[st] ep  184 train 0.0547 val 0.0712 grid=0  <-
+[st] ep  188 train 0.0540 val 0.0705 grid=0  <-
+[st] ep  189 train 0.0540 val 0.0705 grid=0  <-
+[st] ep  191 train 0.0535 val 0.0698 grid=0  <-
+[st] ep  193 train 0.0531 val 0.0697 grid=0  <-
+[st] ep  196 train 0.0516 val 0.0679 grid=0  <-
+[st] ep  200 train 0.0513 val 0.0677 grid=0  <-
+[st] ep  203 train 0.0503 val 0.0672 grid=0  <-
+[st] ep  205 train 0.0498 val 0.0672 grid=0  <-
+[st] ep  206 train 0.0491 val 0.0669 grid=0  <-
+[st] ep  207 train 0.0493 val 0.0663 grid=0  <-
+[st] ep  210 train 0.0482 val 0.0660 grid=0  <-
+[st] ep  211 train 0.0486 val 0.0657 grid=0  <-
+[st] ep  215 train 0.0477 val 0.0653 grid=0  <-
+[st] ep  217 train 0.0473 val 0.0651 grid=0  <-
+[st] ep  218 train 0.0467 val 0.0644 grid=0  <-
+[st] ep  220 train 0.0467 val 0.0655 grid=0
+[st] ep  222 train 0.0462 val 0.0642 grid=0  <-
+[st] ep  224 train 0.0457 val 0.0638 grid=0  <-
+[st] ep  226 train 0.0453 val 0.0632 grid=0  <-
+[st] ep  230 train 0.0448 val 0.0629 grid=0  <-
+[st] ep  231 train 0.0444 val 0.0629 grid=0  <-
+[st] ep  235 train 0.0439 val 0.0627 grid=0  <-
+[st] ep  236 train 0.0437 val 0.0625 grid=0  <-
+[st] ep  237 train 0.0436 val 0.0623 grid=0  <-
+[st] ep  239 train 0.0434 val 0.0621 grid=0  <-
+[st] ep  240 train 0.0432 val 0.0622 grid=0
+[st] ep  242 train 0.0430 val 0.0619 grid=0  <-
+[st] ep  244 train 0.0428 val 0.0618 grid=0  <-
+[st] ep  245 train 0.0426 val 0.0616 grid=0  <-
+[st] ep  246 train 0.0425 val 0.0614 grid=0  <-
+[st] ep  247 train 0.0424 val 0.0614 grid=0  <-
+[st] ep  249 train 0.0422 val 0.0611 grid=0  <-
+[st] ep  252 train 0.0419 val 0.0609 grid=0  <-
+[st] ep  256 train 0.0415 val 0.0609 grid=0  <-
+[st] ep  257 train 0.0413 val 0.0606 grid=0  <-
+[st] ep  259 train 0.0413 val 0.0606 grid=0  <-
+[st] ep  260 train 0.0412 val 0.0605 grid=0  <-
+[st] ep  261 train 0.0410 val 0.0605 grid=0  <-
+[st] ep  263 train 0.0409 val 0.0604 grid=0  <-
+[st] ep  264 train 0.0408 val 0.0603 grid=0  <-
+[st] ep  267 train 0.0406 val 0.0602 grid=0  <-
+[st] ep  269 train 0.0405 val 0.0602 grid=0  <-
+[st] ep  270 train 0.0404 val 0.0600 grid=0  <-
+[st] ep  272 train 0.0403 val 0.0600 grid=0  <-
+[st] ep  274 train 0.0402 val 0.0600 grid=0  <-
+[st] ep  275 train 0.0402 val 0.0599 grid=0  <-
+[st] ep  277 train 0.0401 val 0.0599 grid=0  <-
+[st] ep  279 train 0.0400 val 0.0598 grid=0  <-
+[st] ep  280 train 0.0400 val 0.0598 grid=0
+[st] ep  282 train 0.0399 val 0.0598 grid=0  <-
+[st] ep  283 train 0.0399 val 0.0597 grid=0  <-
+[st] ep  285 train 0.0398 val 0.0597 grid=0  <-
+[st] ep  286 train 0.0398 val 0.0597 grid=0  <-
+[st] ep  289 train 0.0397 val 0.0597 grid=0  <-
+[st] ep  290 train 0.0397 val 0.0597 grid=0  <-
+[st] ep  292 train 0.0396 val 0.0597 grid=0  <-
+[st] best val 0.0597 -> runs_st/ks_mlp_fourier_s0/best.pt
+[fig] wrote figs/fedonet_ks.pdf/.png  (KAN 3.7%, MLP 2.3%)

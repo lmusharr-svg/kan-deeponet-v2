@@ -1,0 +1,37 @@
+Anaconda3 version 2024.06
+torch 2.13.0+cpu on CPU
+>>> ks_mlp_chebyshev_s1  (Sun Jul 12 03:00:20 EDT 2026)
+[train] tag=ks_mlp_chebyshev_s1 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1613 train pairs (16 trajs) / 387 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 255,489 (branch 197,504 / trunk 57,984 / embed 0)
+[train] ep    0  train 0.91820  val 0.93380  grid=0  <- saved
+[train] ep    1  train 0.68347  val 0.88352  grid=0  <- saved
+[train] ep    2  train 0.54110  val 0.84565  grid=0  <- saved
+[train] ep    3  train 0.46110  val 0.81951  grid=0  <- saved
+[train] ep    4  train 0.39716  val 0.79777  grid=0  <- saved
+[train] ep    5  train 0.35105  val 0.79154  grid=0  <- saved
+[train] ep    6  train 0.31108  val 0.78368  grid=0  <- saved
+[train] ep    7  train 0.27748  val 0.78174  grid=0  <- saved
+[train] ep    8  train 0.25687  val 0.77785  grid=0  <- saved
+[train] ep    9  train 0.23097  val 0.77527  grid=0  <- saved
+[train] ep   10  train 0.21036  val 0.77871  grid=0
+[train] ep   11  train 0.19425  val 0.77391  grid=0  <- saved
+[train] ep   14  train 0.16162  val 0.77225  grid=0  <- saved
+[train] ep   17  train 0.13473  val 0.77105  grid=0  <- saved
+[train] ep   20  train 0.11875  val 0.77421  grid=0
+[train] ep   30  train 0.09104  val 0.77832  grid=0
+[train] ep   40  train 0.07714  val 0.78010  grid=0
+[train] early stop at 47 (no val improvement in 30)
+[train] best val 0.77105 @ epoch 17; wall 8s; -> runs/ks_mlp_chebyshev_s1/best.pt
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1613 train pairs (16 trajs) / 387 test pairs (4 trajs) — no trajectory straddles the split
+[eval] ks_mlp_chebyshev_s1  one-step rel-L2 = 0.7711
+[fig] wrote figs/spacetime_ks_mlp_chebyshev_s1.pdf/.png
+[fig] wrote figs/rollout_error_ks_mlp_chebyshev_s1.pdf/.png
+[fig] wrote figs/spectrum_ks_mlp_chebyshev_s1.pdf/.png
+[eval] ks_mlp_chebyshev_s1  VPT = 0.100 (time units)
+[eval] wrote runs/ks_mlp_chebyshev_s1/eval.json
+<<< ks_mlp_chebyshev_s1 done (Sun Jul 12 03:01:13 EDT 2026)

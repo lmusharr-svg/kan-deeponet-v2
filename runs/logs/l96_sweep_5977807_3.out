@@ -1,0 +1,76 @@
+Anaconda3 version 2024.06
+>>> l96_mlp_fourier_s0  (Sun Jul 12 15:46:32 EDT 2026)
+[train] tag=l96_mlp_fourier_s0 device=cpu
+  L96: generating 20 trajectories x 200 steps...
+  L96: 2000 pairs from 20 trajectories
+  [split] group-aware: 1607 train pairs (16 trajs) / 393 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 241,153 (branch 174,976 / trunk 66,176 / embed 0)
+[train] ep    0  train 0.92058  val 0.89210  grid=0  <- saved
+[train] ep    1  train 0.75231  val 0.81309  grid=0  <- saved
+[train] ep    2  train 0.62989  val 0.73722  grid=0  <- saved
+[train] ep    3  train 0.54506  val 0.69521  grid=0  <- saved
+[train] ep    4  train 0.48730  val 0.65146  grid=0  <- saved
+[train] ep    5  train 0.42803  val 0.60882  grid=0  <- saved
+[train] ep    6  train 0.36797  val 0.57619  grid=0  <- saved
+[train] ep    7  train 0.30960  val 0.53623  grid=0  <- saved
+[train] ep    8  train 0.25821  val 0.50305  grid=0  <- saved
+[train] ep    9  train 0.21317  val 0.47884  grid=0  <- saved
+[train] ep   10  train 0.18931  val 0.46070  grid=0  <- saved
+[train] ep   11  train 0.15851  val 0.44782  grid=0  <- saved
+[train] ep   12  train 0.13663  val 0.43616  grid=0  <- saved
+[train] ep   13  train 0.12113  val 0.42374  grid=0  <- saved
+[train] ep   15  train 0.10312  val 0.41282  grid=0  <- saved
+[train] ep   16  train 0.09366  val 0.40700  grid=0  <- saved
+[train] ep   17  train 0.08856  val 0.40210  grid=0  <- saved
+[train] ep   19  train 0.08319  val 0.40204  grid=0  <- saved
+[train] ep   20  train 0.07571  val 0.40295  grid=0
+[train] ep   21  train 0.07577  val 0.39499  grid=0  <- saved
+[train] ep   22  train 0.07596  val 0.39262  grid=0  <- saved
+[train] ep   25  train 0.06964  val 0.39161  grid=0  <- saved
+[train] ep   29  train 0.06346  val 0.38995  grid=0  <- saved
+[train] ep   30  train 0.06332  val 0.38558  grid=0  <- saved
+[train] ep   36  train 0.05813  val 0.38556  grid=0  <- saved
+[train] ep   38  train 0.05546  val 0.38395  grid=0  <- saved
+[train] ep   39  train 0.05737  val 0.38260  grid=0  <- saved
+[train] ep   40  train 0.05715  val 0.38479  grid=0
+[train] ep   41  train 0.05686  val 0.38188  grid=0  <- saved
+[train] ep   43  train 0.05814  val 0.38137  grid=0  <- saved
+[train] ep   44  train 0.05259  val 0.38111  grid=0  <- saved
+[train] ep   46  train 0.05348  val 0.38066  grid=0  <- saved
+[train] ep   48  train 0.05344  val 0.38034  grid=0  <- saved
+[train] ep   50  train 0.05459  val 0.38349  grid=0
+[train] ep   51  train 0.05375  val 0.37829  grid=0  <- saved
+[train] ep   55  train 0.05203  val 0.37746  grid=0  <- saved
+[train] ep   59  train 0.05060  val 0.37676  grid=0  <- saved
+[train] ep   60  train 0.05140  val 0.37906  grid=0
+[train] ep   65  train 0.05116  val 0.37606  grid=0  <- saved
+[train] ep   67  train 0.04976  val 0.37576  grid=0  <- saved
+[train] ep   70  train 0.04552  val 0.37774  grid=0
+[train] ep   71  train 0.04726  val 0.37574  grid=0  <- saved
+[train] ep   75  train 0.04898  val 0.37503  grid=0  <- saved
+[train] ep   79  train 0.04493  val 0.37433  grid=0  <- saved
+[train] ep   80  train 0.04490  val 0.37464  grid=0
+[train] ep   85  train 0.04190  val 0.37239  grid=0  <- saved
+[train] ep   90  train 0.04231  val 0.37585  grid=0
+[train] ep  100  train 0.04167  val 0.37471  grid=0
+[train] ep  110  train 0.04138  val 0.37318  grid=0
+[train] ep  113  train 0.04004  val 0.37209  grid=0  <- saved
+[train] ep  120  train 0.03558  val 0.37173  grid=0  <- saved
+[train] ep  125  train 0.03697  val 0.37034  grid=0  <- saved
+[train] ep  130  train 0.03573  val 0.37189  grid=0
+[train] ep  133  train 0.03609  val 0.36797  grid=0  <- saved
+[train] ep  140  train 0.03588  val 0.37047  grid=0
+[train] ep  150  train 0.03374  val 0.37100  grid=0
+[train] ep  160  train 0.03062  val 0.37079  grid=0
+[train] early stop at 163 (no val improvement in 30)
+[train] best val 0.36797 @ epoch 133; wall 17s; -> runs/l96_mlp_fourier_s0/best.pt
+  L96: generating 20 trajectories x 200 steps...
+  L96: 2000 pairs from 20 trajectories
+  [split] group-aware: 1607 train pairs (16 trajs) / 393 test pairs (4 trajs) — no trajectory straddles the split
+[eval] l96_mlp_fourier_s0  one-step rel-L2 = 0.3680
+[fig] wrote figs/spacetime_l96_mlp_fourier_s0.pdf/.png
+[fig] wrote figs/rollout_error_l96_mlp_fourier_s0.pdf/.png
+[fig] wrote figs/spectrum_l96_mlp_fourier_s0.pdf/.png
+[eval] l96_mlp_fourier_s0  VPT = 0.020 (time units)
+[eval] wrote runs/l96_mlp_fourier_s0/eval.json
+<<< l96_mlp_fourier_s0 done (Sun Jul 12 15:47:01 EDT 2026)

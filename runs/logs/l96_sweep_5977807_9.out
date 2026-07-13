@@ -1,0 +1,59 @@
+Anaconda3 version 2024.06
+>>> l96_kan_none_s0  (Sun Jul 12 15:47:17 EDT 2026)
+[train] tag=l96_kan_none_s0 device=cpu
+  L96: generating 20 trajectories x 200 steps...
+  L96: 2000 pairs from 20 trajectories
+  [split] group-aware: 1607 train pairs (16 trajs) / 393 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 619,009 (branch 174,976 / trunk 444,032 / embed 0)
+[train] ep    0  train 1.04484  val 0.96665  grid=5  <- saved
+[train] ep    1  train 0.89149  val 0.88816  grid=5  <- saved
+[train] ep    2  train 0.79443  val 0.85142  grid=5  <- saved
+[train] ep    3  train 0.71998  val 0.76392  grid=5  <- saved
+[train] ep    4  train 0.63416  val 0.71582  grid=5  <- saved
+[train] ep    5  train 0.59021  val 0.67101  grid=5  <- saved
+[train] ep    6  train 0.55357  val 0.66404  grid=5  <- saved
+[train] ep    7  train 0.50903  val 0.60070  grid=5  <- saved
+[train] ep    9  train 0.42865  val 0.54328  grid=5  <- saved
+[train] ep   10  train 0.38106  val 0.52128  grid=5  <- saved
+[train] ep   11  train 0.34281  val 0.49352  grid=5  <- saved
+[train] ep   12  train 0.31372  val 0.48745  grid=5  <- saved
+[train] ep   13  train 0.29922  val 0.46186  grid=5  <- saved
+[train] ep   14  train 0.27766  val 0.45797  grid=5  <- saved
+[train] ep   15  train 0.26489  val 0.44451  grid=5  <- saved
+[train] ep   16  train 0.27899  val 0.43443  grid=5  <- saved
+[train] ep   17  train 0.24353  val 0.42133  grid=5  <- saved
+[train] ep   18  train 0.24009  val 0.38765  grid=5  <- saved
+[train] ep   20  train 0.19279  val 0.38655  grid=5  <- saved
+[train] ep   21  train 0.18839  val 0.37764  grid=5  <- saved
+[train] ep   22  train 0.18535  val 0.37505  grid=5  <- saved
+[train] ep   23  train 0.19338  val 0.35965  grid=5  <- saved
+[train] ep   24  train 0.17044  val 0.34876  grid=5  <- saved
+[train] ep   30  train 0.15521  val 0.35073  grid=5
+[train] ep   32  train 0.14211  val 0.34453  grid=5  <- saved
+[train] ep   33  train 0.13950  val 0.32906  grid=5  <- saved
+[train] ep   40  train 0.14468  val 0.33858  grid=5
+[train] ep   42  train 0.12476  val 0.31760  grid=5  <- saved
+[train] ep   50  train 0.12501  val 0.31767  grid=5
+[train] ep   53  train 0.10635  val 0.31732  grid=5  <- saved
+[train] ep   55  train 0.11119  val 0.31642  grid=5  <- saved
+[train] ep   56  train 0.10219  val 0.31567  grid=5  <- saved
+[train] ep   60  train 0.10459  val 0.31378  grid=5  <- saved
+[train] ep   65  train 0.10268  val 0.31343  grid=5  <- saved
+[train] ep   70  train 0.10926  val 0.31474  grid=5
+[train] ep   72  train 0.10173  val 0.31096  grid=5  <- saved
+[train] ep   75  train 0.10064  val 0.30342  grid=5  <- saved
+[train] ep   80  train 0.09762  val 0.32037  grid=5
+[train] ep   90  train 0.08963  val 0.31370  grid=5
+[train] ep  100  train 0.08609  val 0.30799  grid=5
+[train] early stop at 105 (no val improvement in 30)
+[train] best val 0.30342 @ epoch 75; wall 38s; -> runs/l96_kan_none_s0/best.pt
+  L96: generating 20 trajectories x 200 steps...
+  L96: 2000 pairs from 20 trajectories
+  [split] group-aware: 1607 train pairs (16 trajs) / 393 test pairs (4 trajs) — no trajectory straddles the split
+[eval] l96_kan_none_s0  one-step rel-L2 = 0.3034
+[fig] wrote figs/spacetime_l96_kan_none_s0.pdf/.png
+[fig] wrote figs/rollout_error_l96_kan_none_s0.pdf/.png
+[fig] wrote figs/spectrum_l96_kan_none_s0.pdf/.png
+[eval] l96_kan_none_s0  VPT = 0.020 (time units)
+[eval] wrote runs/l96_kan_none_s0/eval.json
+<<< l96_kan_none_s0 done (Sun Jul 12 15:48:05 EDT 2026)

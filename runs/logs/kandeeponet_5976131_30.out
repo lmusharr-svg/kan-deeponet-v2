@@ -1,0 +1,3 @@
+Anaconda3 version 2024.06
+torch 2.13.0+cpu on CPU
+SKIP burgers_kan_fourier_s0 (already has eval.json)

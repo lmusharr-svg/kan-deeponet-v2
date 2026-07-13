@@ -1,0 +1,8 @@
+/lustre/isaac24/proj/UTK0420/lamisa/kan-deeponet-v2/figures_spacetime.py:104: RuntimeWarning: overflow encountered in square
+  e = np.sqrt(np.mean((pred - truth) ** 2, axis=1)) / (rms + 1e-12)
+/nfs/home/lmusharr/torch_env/lib/python3.11/site-packages/numpy/_core/_methods.py:132: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+/lustre/isaac24/proj/UTK0420/lamisa/kan-deeponet-v2/figures_spacetime.py:117: RuntimeWarning: overflow encountered in square
+  e = np.sqrt(np.mean((p - truth) ** 2, axis=1)) / (rms + 1e-12)
+/lustre/isaac24/proj/UTK0420/lamisa/kan-deeponet-v2/figures_spacetime.py:137: RuntimeWarning: overflow encountered in square
+  return np.mean(np.abs(u_hat) ** 2, axis=0)

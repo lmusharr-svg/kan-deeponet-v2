@@ -1,0 +1,55 @@
+{
+  "data": {
+    "pde_type": "ks",
+    "n_samples": 2000,
+    "resolution": 128,
+    "n_sensors_branch": 128,
+    "n_eval": 128,
+    "n_skip": 3,
+    "train_ratio": 0.8,
+    "chaotic": true
+  },
+  "model": {
+    "trunk_type": "kan",
+    "latent_dim": 128,
+    "branch_hidden": [
+      256,
+      256,
+      256
+    ],
+    "trunk_hidden": [
+      128,
+      128,
+      128
+    ],
+    "activation": "gelu",
+    "dropout": 0.0,
+    "kan_grid_size": 5,
+    "kan_spline_order": 3,
+    "kan_grid_range": [
+      -1.0,
+      1.0
+    ],
+    "kan_use_layernorm": false,
+    "grid_extension_schedule": []
+  },
+  "spectral": {
+    "embedding_type": "none",
+    "n_frequencies": 64,
+    "sigma": 10.0,
+    "learnable": false,
+    "concatenate_input": true,
+    "seed": 2
+  },
+  "train": {
+    "epochs": 300,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "sparsity_mu1": 0.0,
+    "sparsity_mu2": 0.0,
+    "patience": 30,
+    "seed": 2,
+    "device": "cpu"
+  }
+}

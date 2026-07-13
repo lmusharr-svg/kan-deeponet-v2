@@ -1,0 +1,6 @@
+{
+  "tag": "ks_kan_chebyshev_s2_v2",
+  "onestep_rel_l2": 0.5910341739654541,
+  "valid_prediction_time": 0.02,
+  "rollout_steps": 20
+}

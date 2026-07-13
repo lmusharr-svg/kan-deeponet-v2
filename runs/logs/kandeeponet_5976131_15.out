@@ -1,0 +1,32 @@
+Anaconda3 version 2024.06
+torch 2.13.0+cpu on CPU
+>>> ks_kan_chebyshev_s0  (Sun Jul 12 03:02:15 EDT 2026)
+[train] tag=ks_kan_chebyshev_s0 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 715,265 (branch 197,504 / trunk 517,760 / embed 0)
+[train] ep    0  train 0.76549  val 0.85946  grid=5  <- saved
+[train] ep    1  train 0.40120  val 0.82008  grid=5  <- saved
+[train] ep    2  train 0.27489  val 0.79419  grid=5  <- saved
+[train] ep    3  train 0.21097  val 0.79249  grid=5  <- saved
+[train] ep    4  train 0.18528  val 0.78937  grid=5  <- saved
+[train] ep    5  train 0.16317  val 0.78720  grid=5  <- saved
+[train] ep    7  train 0.14883  val 0.78370  grid=5  <- saved
+[train] ep    8  train 0.13767  val 0.78349  grid=5  <- saved
+[train] ep   10  train 0.12818  val 0.78180  grid=5  <- saved
+[train] ep   20  train 0.10923  val 0.78670  grid=5
+[train] ep   30  train 0.08250  val 0.79173  grid=5
+[train] ep   40  train 0.08064  val 0.79423  grid=5
+[train] early stop at 40 (no val improvement in 30)
+[train] best val 0.78180 @ epoch 10; wall 19s; -> runs/ks_kan_chebyshev_s0/best.pt
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[eval] ks_kan_chebyshev_s0  one-step rel-L2 = 0.7818
+[fig] wrote figs/spacetime_ks_kan_chebyshev_s0.pdf/.png
+[fig] wrote figs/rollout_error_ks_kan_chebyshev_s0.pdf/.png
+[fig] wrote figs/spectrum_ks_kan_chebyshev_s0.pdf/.png
+[eval] ks_kan_chebyshev_s0  VPT = 0.100 (time units)
+[eval] wrote runs/ks_kan_chebyshev_s0/eval.json
+<<< ks_kan_chebyshev_s0 done (Sun Jul 12 03:03:04 EDT 2026)

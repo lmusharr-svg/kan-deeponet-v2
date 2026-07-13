@@ -1,0 +1,73 @@
+[train] tag=darcy_mlp_chebyshev_s0 device=cpu
+  Darcy: solved 50/500
+  Darcy: solved 100/500
+  Darcy: solved 150/500
+  Darcy: solved 200/500
+  Darcy: solved 250/500
+  Darcy: solved 300/500
+  Darcy: solved 350/500
+  Darcy: solved 400/500
+  Darcy: solved 450/500
+  Darcy: solved 500/500
+[train] params: 1,279,617 (branch 1,213,312 / trunk 66,304 / embed 0)
+[train] ep    0  train 22.59752  val 8.93879  grid=0  <- saved
+[train] ep    1  train 6.07982  val 3.50368  grid=0  <- saved
+[train] ep    2  train 1.88734  val 1.33747  grid=0  <- saved
+[train] ep    3  train 0.91250  val 0.99327  grid=0  <- saved
+[train] ep    4  train 0.68125  val 0.63128  grid=0  <- saved
+[train] ep    5  train 0.50372  val 0.45425  grid=0  <- saved
+[train] ep    6  train 0.36602  val 0.30849  grid=0  <- saved
+[train] ep    7  train 0.31218  val 0.30540  grid=0  <- saved
+[train] ep    8  train 0.29754  val 0.27400  grid=0  <- saved
+[train] ep    9  train 0.27758  val 0.26298  grid=0  <- saved
+[train] ep   10  train 0.26598  val 0.25780  grid=0  <- saved
+[train] ep   11  train 0.26089  val 0.25373  grid=0  <- saved
+[train] ep   12  train 0.25661  val 0.25205  grid=0  <- saved
+[train] ep   13  train 0.25356  val 0.24703  grid=0  <- saved
+[train] ep   14  train 0.24803  val 0.24409  grid=0  <- saved
+[train] ep   15  train 0.24448  val 0.23917  grid=0  <- saved
+[train] ep   16  train 0.23997  val 0.23806  grid=0  <- saved
+[train] ep   17  train 0.23735  val 0.23356  grid=0  <- saved
+[train] ep   18  train 0.23375  val 0.23116  grid=0  <- saved
+[train] ep   19  train 0.23020  val 0.22756  grid=0  <- saved
+[train] ep   20  train 0.22760  val 0.22476  grid=0  <- saved
+[train] ep   21  train 0.22435  val 0.22200  grid=0  <- saved
+[train] ep   22  train 0.22262  val 0.22106  grid=0  <- saved
+[train] ep   24  train 0.21929  val 0.21631  grid=0  <- saved
+[train] ep   25  train 0.21540  val 0.21031  grid=0  <- saved
+[train] ep   26  train 0.20656  val 0.20848  grid=0  <- saved
+[train] ep   27  train 0.20569  val 0.20442  grid=0  <- saved
+[train] ep   28  train 0.19983  val 0.20058  grid=0  <- saved
+[train] ep   29  train 0.19482  val 0.19749  grid=0  <- saved
+[train] ep   30  train 0.19286  val 0.19647  grid=0  <- saved
+[train] ep   31  train 0.18687  val 0.19177  grid=0  <- saved
+[train] ep   32  train 0.18309  val 0.18844  grid=0  <- saved
+[train] ep   33  train 0.18620  val 0.18755  grid=0  <- saved
+[train] ep   36  train 0.17748  val 0.18425  grid=0  <- saved
+[train] ep   37  train 0.18288  val 0.18141  grid=0  <- saved
+[train] ep   38  train 0.18355  val 0.17684  grid=0  <- saved
+[train] ep   40  train 0.16793  val 0.17906  grid=0
+[train] ep   42  train 0.17505  val 0.17645  grid=0  <- saved
+[train] ep   43  train 0.16265  val 0.17382  grid=0  <- saved
+[train] ep   49  train 0.15875  val 0.17045  grid=0  <- saved
+[train] ep   50  train 0.15559  val 0.17438  grid=0
+[train] ep   52  train 0.15469  val 0.16852  grid=0  <- saved
+[train] ep   56  train 0.15219  val 0.16801  grid=0  <- saved
+[train] ep   57  train 0.14928  val 0.16700  grid=0  <- saved
+[train] ep   60  train 0.15031  val 0.16876  grid=0
+[train] ep   62  train 0.14640  val 0.16613  grid=0  <- saved
+[train] ep   64  train 0.14518  val 0.16575  grid=0  <- saved
+[train] ep   67  train 0.14517  val 0.16560  grid=0  <- saved
+[train] ep   68  train 0.14366  val 0.16489  grid=0  <- saved
+[train] ep   70  train 0.14261  val 0.16582  grid=0
+[train] ep   78  train 0.13997  val 0.16457  grid=0  <- saved
+[train] ep   80  train 0.13987  val 0.16500  grid=0
+[train] ep   90  train 0.13746  val 0.16554  grid=0
+[train] ep   98  train 0.13604  val 0.16445  grid=0  <- saved
+[train] ep  100  train 0.13564  val 0.16514  grid=0
+[train] ep  106  train 0.13505  val 0.16445  grid=0  <- saved
+[train] ep  110  train 0.13453  val 0.16489  grid=0
+[train] ep  120  train 0.13386  val 0.16510  grid=0
+[train] ep  130  train 0.13341  val 0.16482  grid=0
+[train] early stop at 136 (no val improvement in 30)
+[train] best val 0.16445 @ epoch 106; wall 15s; -> runs/darcy_mlp_chebyshev_s0_v2/best.pt

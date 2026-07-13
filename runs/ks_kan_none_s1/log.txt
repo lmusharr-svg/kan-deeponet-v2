@@ -1,0 +1,38 @@
+[train] tag=ks_kan_none_s1 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1698 train pairs (17 trajs) / 302 test pairs (3 trajs) — no trajectory straddles the split
+[train] params: 641,537 (branch 197,504 / trunk 444,032 / embed 0)
+[train] ep    0  train 1.05910  val 1.00690  grid=5  <- saved
+[train] ep    1  train 0.97105  val 1.00205  grid=5  <- saved
+[train] ep    2  train 0.95589  val 0.99268  grid=5  <- saved
+[train] ep    3  train 0.91540  val 0.95278  grid=5  <- saved
+[train] ep    4  train 0.87147  val 0.94066  grid=5  <- saved
+[train] ep    5  train 0.82510  val 0.92312  grid=5  <- saved
+[train] ep    6  train 0.78267  val 0.89975  grid=5  <- saved
+[train] ep    7  train 0.73192  val 0.89465  grid=5  <- saved
+[train] ep    8  train 0.70774  val 0.88382  grid=5  <- saved
+[train] ep    9  train 0.66263  val 0.87027  grid=5  <- saved
+[train] ep   10  train 0.66215  val 0.83547  grid=5  <- saved
+[train] ep   11  train 0.58483  val 0.82431  grid=5  <- saved
+[train] ep   12  train 0.54892  val 0.80983  grid=5  <- saved
+[train] ep   13  train 0.52558  val 0.79822  grid=5  <- saved
+[train] ep   14  train 0.49711  val 0.79193  grid=5  <- saved
+[train] ep   15  train 0.44765  val 0.76016  grid=5  <- saved
+[train] ep   16  train 0.41111  val 0.75644  grid=5  <- saved
+[train] ep   17  train 0.39962  val 0.73250  grid=5  <- saved
+[train] ep   20  train 0.37630  val 0.73284  grid=5
+[train] ep   21  train 0.34716  val 0.71185  grid=5  <- saved
+[train] ep   22  train 0.33269  val 0.70924  grid=5  <- saved
+[train] ep   24  train 0.31057  val 0.70183  grid=5  <- saved
+[train] ep   29  train 0.27961  val 0.69937  grid=5  <- saved
+[train] ep   30  train 0.28444  val 0.71161  grid=5
+[train] ep   31  train 0.26815  val 0.69865  grid=5  <- saved
+[train] ep   38  train 0.22590  val 0.69456  grid=5  <- saved
+[train] ep   40  train 0.22259  val 0.69804  grid=5
+[train] ep   48  train 0.20208  val 0.69436  grid=5  <- saved
+[train] ep   50  train 0.20656  val 0.70762  grid=5
+[train] ep   60  train 0.17219  val 0.70475  grid=5
+[train] ep   70  train 0.16384  val 0.71366  grid=5
+[train] early stop at 78 (no val improvement in 30)
+[train] best val 0.69436 @ epoch 48; wall 32s; -> runs/ks_kan_none_s1/best.pt

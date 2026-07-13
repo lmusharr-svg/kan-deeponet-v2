@@ -1,0 +1,6 @@
+{
+  "tag": "ks_kan_fourier_s0_v2",
+  "onestep_rel_l2": 0.5923389196395874,
+  "valid_prediction_time": 0.02,
+  "rollout_steps": 20
+}

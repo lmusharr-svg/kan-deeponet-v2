@@ -1,0 +1,14 @@
+Anaconda3 version 2024.06
+>>> darcy_mlp_fourier_s2_v2  (Sun Jul 12 14:44:57 EDT 2026)
+[train] tag=darcy_mlp_fourier_s2 device=cpu
+  Darcy: solved 50/500
+  Darcy: solved 100/500
+  Darcy: solved 150/500
+  Darcy: solved 200/500
+  Darcy: solved 250/500
+  Darcy: solved 300/500
+  Darcy: solved 350/500
+  Darcy: solved 400/500
+  Darcy: solved 450/500
+  Darcy: solved 500/500
+[train] params: 247,425 (branch 181,120 / trunk 66,304 / embed 0)

@@ -1,0 +1,6 @@
+{
+  "tag": "ks_kan_none_s1",
+  "onestep_rel_l2": 0.694362461566925,
+  "valid_prediction_time": 0.03,
+  "rollout_steps": 400
+}

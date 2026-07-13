@@ -1,0 +1,6 @@
+{
+  "tag": "l96_mlp_fourier_s0",
+  "onestep_rel_l2": 0.3679731488227844,
+  "valid_prediction_time": 0.02,
+  "rollout_steps": 20
+}

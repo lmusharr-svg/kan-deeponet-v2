@@ -1,0 +1,35 @@
+[train] tag=ks_kan_fourier_s1 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1698 train pairs (17 trajs) / 302 test pairs (3 trajs) — no trajectory straddles the split
+[train] params: 788,993 (branch 197,504 / trunk 591,488 / embed 0)
+[train] ep    0  train 0.85058  val 0.80536  grid=5  <- saved
+[train] ep    1  train 0.44776  val 0.70322  grid=5  <- saved
+[train] ep    2  train 0.31558  val 0.67101  grid=5  <- saved
+[train] ep    3  train 0.24225  val 0.63855  grid=5  <- saved
+[train] ep    4  train 0.21263  val 0.63849  grid=5  <- saved
+[train] ep    5  train 0.17800  val 0.61652  grid=5  <- saved
+[train] ep    6  train 0.16584  val 0.61610  grid=5  <- saved
+[train] ep    7  train 0.15928  val 0.60425  grid=5  <- saved
+[train] ep    8  train 0.14611  val 0.59415  grid=5  <- saved
+[train] ep   10  train 0.13089  val 0.58605  grid=5  <- saved
+[train] ep   11  train 0.12402  val 0.57980  grid=5  <- saved
+[train] ep   14  train 0.11453  val 0.57586  grid=5  <- saved
+[train] ep   16  train 0.11030  val 0.57065  grid=5  <- saved
+[train] ep   17  train 0.10647  val 0.56902  grid=5  <- saved
+[train] ep   19  train 0.10488  val 0.56176  grid=5  <- saved
+[train] ep   20  train 0.10253  val 0.56764  grid=5
+[train] ep   22  train 0.10230  val 0.56084  grid=5  <- saved
+[train] ep   27  train 0.09244  val 0.55856  grid=5  <- saved
+[train] ep   30  train 0.09244  val 0.56155  grid=5
+[train] ep   33  train 0.08835  val 0.55801  grid=5  <- saved
+[train] ep   37  train 0.08438  val 0.55759  grid=5  <- saved
+[train] ep   40  train 0.08263  val 0.55967  grid=5
+[train] ep   46  train 0.07846  val 0.55294  grid=5  <- saved
+[train] ep   50  train 0.07707  val 0.55808  grid=5
+[train] ep   51  train 0.07433  val 0.55177  grid=5  <- saved
+[train] ep   60  train 0.07545  val 0.55384  grid=5
+[train] ep   70  train 0.06749  val 0.55663  grid=5
+[train] ep   80  train 0.05974  val 0.55926  grid=5
+[train] early stop at 81 (no val improvement in 30)
+[train] best val 0.55177 @ epoch 51; wall 36s; -> runs/ks_kan_fourier_s1/best.pt

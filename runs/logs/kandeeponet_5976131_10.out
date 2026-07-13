@@ -1,0 +1,40 @@
+Anaconda3 version 2024.06
+torch 2.13.0+cpu on CPU
+>>> ks_kan_none_s1  (Sun Jul 12 03:01:00 EDT 2026)
+[train] tag=ks_kan_none_s1 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1613 train pairs (16 trajs) / 387 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 641,537 (branch 197,504 / trunk 444,032 / embed 0)
+[train] ep    0  train 1.01916  val 1.00486  grid=5  <- saved
+[train] ep    1  train 0.95419  val 0.98893  grid=5  <- saved
+[train] ep    2  train 0.90525  val 0.98015  grid=5  <- saved
+[train] ep    3  train 0.85870  val 0.96172  grid=5  <- saved
+[train] ep    4  train 0.80362  val 0.92998  grid=5  <- saved
+[train] ep    6  train 0.69673  val 0.92024  grid=5  <- saved
+[train] ep    7  train 0.65386  val 0.90136  grid=5  <- saved
+[train] ep    8  train 0.63437  val 0.88951  grid=5  <- saved
+[train] ep    9  train 0.60132  val 0.88951  grid=5  <- saved
+[train] ep   10  train 0.55787  val 0.87655  grid=5  <- saved
+[train] ep   11  train 0.50637  val 0.86849  grid=5  <- saved
+[train] ep   12  train 0.47207  val 0.85732  grid=5  <- saved
+[train] ep   13  train 0.46617  val 0.85433  grid=5  <- saved
+[train] ep   14  train 0.43839  val 0.85403  grid=5  <- saved
+[train] ep   15  train 0.41077  val 0.84021  grid=5  <- saved
+[train] ep   20  train 0.33534  val 0.84699  grid=5
+[train] ep   26  train 0.28542  val 0.83929  grid=5  <- saved
+[train] ep   30  train 0.26658  val 0.84500  grid=5
+[train] ep   40  train 0.21885  val 0.85522  grid=5
+[train] ep   50  train 0.18408  val 0.85401  grid=5
+[train] early stop at 56 (no val improvement in 30)
+[train] best val 0.83929 @ epoch 26; wall 21s; -> runs/ks_kan_none_s1/best.pt
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1613 train pairs (16 trajs) / 387 test pairs (4 trajs) — no trajectory straddles the split
+[eval] ks_kan_none_s1  one-step rel-L2 = 0.8393
+[fig] wrote figs/spacetime_ks_kan_none_s1.pdf/.png
+[fig] wrote figs/rollout_error_ks_kan_none_s1.pdf/.png
+[fig] wrote figs/spectrum_ks_kan_none_s1.pdf/.png
+[eval] ks_kan_none_s1  VPT = 0.100 (time units)
+[eval] wrote runs/ks_kan_none_s1/eval.json
+<<< ks_kan_none_s1 done (Sun Jul 12 03:01:54 EDT 2026)

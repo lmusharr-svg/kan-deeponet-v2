@@ -1,0 +1,72 @@
+Anaconda3 version 2024.06
+>>> l96_kan_chebyshev_s2  (Sun Jul 12 15:49:18 EDT 2026)
+[train] tag=l96_kan_chebyshev_s2 device=cpu
+  L96: generating 20 trajectories x 200 steps...
+  L96: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 692,737 (branch 174,976 / trunk 517,760 / embed 0)
+[train] ep    0  train 0.79568  val 0.67209  grid=5  <- saved
+[train] ep    1  train 0.42655  val 0.50889  grid=5  <- saved
+[train] ep    2  train 0.29574  val 0.40464  grid=5  <- saved
+[train] ep    3  train 0.22524  val 0.37854  grid=5  <- saved
+[train] ep    4  train 0.20904  val 0.34535  grid=5  <- saved
+[train] ep    5  train 0.17914  val 0.33536  grid=5  <- saved
+[train] ep    6  train 0.16651  val 0.32276  grid=5  <- saved
+[train] ep    7  train 0.15319  val 0.31679  grid=5  <- saved
+[train] ep    8  train 0.14814  val 0.31343  grid=5  <- saved
+[train] ep    9  train 0.14260  val 0.30199  grid=5  <- saved
+[train] ep   10  train 0.13857  val 0.30755  grid=5
+[train] ep   11  train 0.13094  val 0.29736  grid=5  <- saved
+[train] ep   12  train 0.12122  val 0.29171  grid=5  <- saved
+[train] ep   14  train 0.12106  val 0.28533  grid=5  <- saved
+[train] ep   15  train 0.11201  val 0.27973  grid=5  <- saved
+[train] ep   20  train 0.11053  val 0.28490  grid=5
+[train] ep   21  train 0.11050  val 0.27273  grid=5  <- saved
+[train] ep   23  train 0.10185  val 0.27060  grid=5  <- saved
+[train] ep   27  train 0.09628  val 0.26865  grid=5  <- saved
+[train] ep   29  train 0.09336  val 0.26376  grid=5  <- saved
+[train] ep   30  train 0.09316  val 0.26605  grid=5
+[train] ep   33  train 0.08573  val 0.26310  grid=5  <- saved
+[train] ep   35  train 0.08579  val 0.26169  grid=5  <- saved
+[train] ep   39  train 0.08747  val 0.26151  grid=5  <- saved
+[train] ep   40  train 0.08362  val 0.25574  grid=5  <- saved
+[train] ep   45  train 0.07918  val 0.25010  grid=5  <- saved
+[train] ep   50  train 0.07950  val 0.25427  grid=5
+[train] ep   60  train 0.07224  val 0.24739  grid=5  <- saved
+[train] ep   63  train 0.07282  val 0.24616  grid=5  <- saved
+[train] ep   68  train 0.06753  val 0.24355  grid=5  <- saved
+[train] ep   70  train 0.07104  val 0.24595  grid=5
+[train] ep   71  train 0.07260  val 0.24236  grid=5  <- saved
+[train] ep   76  train 0.06673  val 0.24087  grid=5  <- saved
+[train] ep   80  train 0.06238  val 0.24007  grid=5  <- saved
+[train] ep   85  train 0.06427  val 0.23899  grid=5  <- saved
+[train] ep   89  train 0.06689  val 0.23718  grid=5  <- saved
+[train] ep   90  train 0.06330  val 0.23859  grid=5
+[train] ep   95  train 0.06318  val 0.23702  grid=5  <- saved
+[train] ep  100  train 0.06309  val 0.23729  grid=5
+[train] ep  104  train 0.05518  val 0.23587  grid=5  <- saved
+[train] ep  108  train 0.05715  val 0.23379  grid=5  <- saved
+[train] ep  110  train 0.05392  val 0.23319  grid=5  <- saved
+[train] ep  120  train 0.05169  val 0.23254  grid=5  <- saved
+[train] ep  122  train 0.05593  val 0.23008  grid=5  <- saved
+[train] ep  126  train 0.04916  val 0.22883  grid=5  <- saved
+[train] ep  130  train 0.05377  val 0.23206  grid=5
+[train] ep  138  train 0.04717  val 0.22791  grid=5  <- saved
+[train] ep  140  train 0.05071  val 0.22929  grid=5
+[train] ep  143  train 0.04565  val 0.22742  grid=5  <- saved
+    Grid extended to G=10 (n_basis=13)
+[train] ep  150  train 0.11948  val 0.24643  grid=10
+[train] ep  160  train 0.07292  val 0.23503  grid=10
+[train] ep  170  train 0.06641  val 0.23558  grid=10
+[train] early stop at 173 (no val improvement in 30)
+[train] best val 0.22742 @ epoch 143; wall 66s; -> runs/l96_kan_chebyshev_s2/best.pt
+  L96: generating 20 trajectories x 200 steps...
+  L96: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[eval] l96_kan_chebyshev_s2  one-step rel-L2 = 0.2274
+[fig] wrote figs/spacetime_l96_kan_chebyshev_s2.pdf/.png
+[fig] wrote figs/rollout_error_l96_kan_chebyshev_s2.pdf/.png
+[fig] wrote figs/spectrum_l96_kan_chebyshev_s2.pdf/.png
+[eval] l96_kan_chebyshev_s2  VPT = 0.020 (time units)
+[eval] wrote runs/l96_kan_chebyshev_s2/eval.json
+<<< l96_kan_chebyshev_s2 done (Sun Jul 12 15:50:35 EDT 2026)

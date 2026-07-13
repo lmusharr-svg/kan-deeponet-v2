@@ -1,0 +1,70 @@
+Anaconda3 version 2024.06
+>>> ks_mlp_fourier_s0_v2  nskip=2 nsamp=2000 ep=400 ext='' (Sun Jul 12 12:54:10 EDT 2026)
+[train] tag=ks_mlp_fourier_s0 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1607 train pairs (16 trajs) / 393 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 263,681 (branch 197,504 / trunk 66,176 / embed 0)
+[train] ep    0  train 0.90382  val 0.91453  grid=0  <- saved
+[train] ep    1  train 0.68475  val 0.87646  grid=0  <- saved
+[train] ep    2  train 0.57128  val 0.83794  grid=0  <- saved
+[train] ep    3  train 0.47201  val 0.82443  grid=0  <- saved
+[train] ep    4  train 0.40323  val 0.81506  grid=0  <- saved
+[train] ep    5  train 0.34102  val 0.80851  grid=0  <- saved
+[train] ep    6  train 0.29689  val 0.80322  grid=0  <- saved
+[train] ep    7  train 0.26252  val 0.79853  grid=0  <- saved
+[train] ep    8  train 0.23187  val 0.79217  grid=0  <- saved
+[train] ep    9  train 0.20422  val 0.79077  grid=0  <- saved
+[train] ep   10  train 0.18629  val 0.78908  grid=0  <- saved
+[train] ep   12  train 0.16011  val 0.78684  grid=0  <- saved
+[train] ep   15  train 0.13992  val 0.78676  grid=0  <- saved
+[train] ep   17  train 0.13207  val 0.78434  grid=0  <- saved
+[train] ep   18  train 0.13080  val 0.78375  grid=0  <- saved
+[train] ep   19  train 0.12382  val 0.78309  grid=0  <- saved
+[train] ep   20  train 0.10818  val 0.78099  grid=0  <- saved
+[train] ep   25  train 0.10102  val 0.78078  grid=0  <- saved
+[train] ep   26  train 0.09290  val 0.77952  grid=0  <- saved
+[train] ep   27  train 0.09090  val 0.77909  grid=0  <- saved
+[train] ep   28  train 0.08615  val 0.77907  grid=0  <- saved
+[train] ep   29  train 0.08323  val 0.77739  grid=0  <- saved
+[train] ep   30  train 0.08880  val 0.77489  grid=0  <- saved
+[train] ep   31  train 0.07944  val 0.77409  grid=0  <- saved
+[train] ep   36  train 0.07977  val 0.77265  grid=0  <- saved
+[train] ep   37  train 0.07578  val 0.77116  grid=0  <- saved
+[train] ep   40  train 0.07543  val 0.77218  grid=0
+[train] ep   41  train 0.08034  val 0.77110  grid=0  <- saved
+[train] ep   42  train 0.07394  val 0.77049  grid=0  <- saved
+[train] ep   43  train 0.07592  val 0.77013  grid=0  <- saved
+[train] ep   44  train 0.07438  val 0.76907  grid=0  <- saved
+[train] ep   50  train 0.06660  val 0.76840  grid=0  <- saved
+[train] ep   56  train 0.06340  val 0.76758  grid=0  <- saved
+[train] ep   58  train 0.06068  val 0.76643  grid=0  <- saved
+[train] ep   60  train 0.05785  val 0.76631  grid=0  <- saved
+[train] ep   61  train 0.06015  val 0.76475  grid=0  <- saved
+[train] ep   68  train 0.05765  val 0.76473  grid=0  <- saved
+[train] ep   70  train 0.05745  val 0.76781  grid=0
+[train] ep   71  train 0.05999  val 0.76392  grid=0  <- saved
+[train] ep   80  train 0.05315  val 0.76393  grid=0
+[train] ep   84  train 0.05531  val 0.76298  grid=0  <- saved
+[train] ep   86  train 0.05483  val 0.76221  grid=0  <- saved
+[train] ep   90  train 0.04891  val 0.76270  grid=0
+[train] ep  100  train 0.04504  val 0.76399  grid=0
+[train] ep  106  train 0.05025  val 0.76198  grid=0  <- saved
+[train] ep  109  train 0.04427  val 0.76186  grid=0  <- saved
+[train] ep  110  train 0.04382  val 0.76333  grid=0
+[train] ep  113  train 0.04644  val 0.76051  grid=0  <- saved
+[train] ep  120  train 0.04077  val 0.76352  grid=0
+[train] ep  130  train 0.04122  val 0.76188  grid=0
+[train] ep  140  train 0.04035  val 0.76224  grid=0
+[train] early stop at 143 (no val improvement in 30)
+[train] best val 0.76051 @ epoch 113; wall 41s; -> runs/ks_mlp_fourier_s0_v2/best.pt
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1607 train pairs (16 trajs) / 393 test pairs (4 trajs) — no trajectory straddles the split
+[eval] ks_mlp_fourier_s0_v2  one-step rel-L2 = 0.7605
+[fig] wrote figs/spacetime_ks_mlp_fourier_s0_v2.pdf/.png
+[fig] wrote figs/rollout_error_ks_mlp_fourier_s0_v2.pdf/.png
+[fig] wrote figs/spectrum_ks_mlp_fourier_s0_v2.pdf/.png
+[eval] ks_mlp_fourier_s0_v2  VPT = 0.020 (time units)
+[eval] wrote runs/ks_mlp_fourier_s0_v2/eval.json
+<<< ks_mlp_fourier_s0_v2 done (Sun Jul 12 12:55:17 EDT 2026)

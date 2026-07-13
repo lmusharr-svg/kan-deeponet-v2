@@ -1,0 +1,35 @@
+Anaconda3 version 2024.06
+torch 2.13.0+cpu on CPU
+>>> ks_mlp_fourier_s0  (Sun Jul 12 02:59:02 EDT 2026)
+[train] tag=ks_mlp_fourier_s0 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 263,681 (branch 197,504 / trunk 66,176 / embed 0)
+[train] ep    0  train 0.90446  val 0.91161  grid=0  <- saved
+[train] ep    1  train 0.66312  val 0.86751  grid=0  <- saved
+[train] ep    2  train 0.53227  val 0.82740  grid=0  <- saved
+[train] ep    3  train 0.44087  val 0.80924  grid=0  <- saved
+[train] ep    4  train 0.37036  val 0.80323  grid=0  <- saved
+[train] ep    5  train 0.31441  val 0.79243  grid=0  <- saved
+[train] ep    6  train 0.27255  val 0.78780  grid=0  <- saved
+[train] ep    7  train 0.24235  val 0.78539  grid=0  <- saved
+[train] ep    8  train 0.21743  val 0.78345  grid=0  <- saved
+[train] ep   10  train 0.19068  val 0.78310  grid=0  <- saved
+[train] ep   14  train 0.14790  val 0.78103  grid=0  <- saved
+[train] ep   17  train 0.12217  val 0.77974  grid=0  <- saved
+[train] ep   20  train 0.11234  val 0.78130  grid=0
+[train] ep   30  train 0.08846  val 0.78522  grid=0
+[train] ep   40  train 0.07418  val 0.78667  grid=0
+[train] early stop at 47 (no val improvement in 30)
+[train] best val 0.77974 @ epoch 17; wall 5s; -> runs/ks_mlp_fourier_s0/best.pt
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[eval] ks_mlp_fourier_s0  one-step rel-L2 = 0.7797
+[fig] wrote figs/spacetime_ks_mlp_fourier_s0.pdf/.png
+[fig] wrote figs/rollout_error_ks_mlp_fourier_s0.pdf/.png
+[fig] wrote figs/spectrum_ks_mlp_fourier_s0.pdf/.png
+[eval] ks_mlp_fourier_s0  VPT = 0.100 (time units)
+[eval] wrote runs/ks_mlp_fourier_s0/eval.json
+<<< ks_mlp_fourier_s0 done (Sun Jul 12 02:59:39 EDT 2026)

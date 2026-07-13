@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/lustre/isaac24/proj/UTK0420/lamisa/kan-deeponet-v2/evaluate.py", line 127, in <module>
+    main()
+  File "/lustre/isaac24/proj/UTK0420/lamisa/kan-deeponet-v2/evaluate.py", line 111, in main
+    model, cfg = load_model(a.tag, device)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/isaac24/proj/UTK0420/lamisa/kan-deeponet-v2/evaluate.py", line 44, in load_model
+    model.load_state_dict(torch.load(f"{run}/best.pt", map_location=device))
+  File "/nfs/home/lmusharr/torch_env/lib/python3.11/site-packages/torch/nn/modules/module.py", line 2638, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for DeepONet:
+	size mismatch for trunk_net.layers.0.spline_weight: copying a param with shape torch.Size([128, 1, 8]) from checkpoint, the shape in current model is torch.Size([128, 1, 23]).
+	size mismatch for trunk_net.layers.0.basis.grid: copying a param with shape torch.Size([12]) from checkpoint, the shape in current model is torch.Size([27]).
+	size mismatch for trunk_net.layers.1.spline_weight: copying a param with shape torch.Size([128, 128, 8]) from checkpoint, the shape in current model is torch.Size([128, 128, 23]).
+	size mismatch for trunk_net.layers.1.basis.grid: copying a param with shape torch.Size([12]) from checkpoint, the shape in current model is torch.Size([27]).
+	size mismatch for trunk_net.layers.2.spline_weight: copying a param with shape torch.Size([128, 128, 8]) from checkpoint, the shape in current model is torch.Size([128, 128, 23]).
+	size mismatch for trunk_net.layers.2.basis.grid: copying a param with shape torch.Size([12]) from checkpoint, the shape in current model is torch.Size([27]).
+	size mismatch for trunk_net.layers.3.spline_weight: copying a param with shape torch.Size([128, 128, 8]) from checkpoint, the shape in current model is torch.Size([128, 128, 23]).
+	size mismatch for trunk_net.layers.3.basis.grid: copying a param with shape torch.Size([12]) from checkpoint, the shape in current model is torch.Size([27]).

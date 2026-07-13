@@ -1,0 +1,34 @@
+Anaconda3 version 2024.06
+>>> ks_kan_fourier_s1_v2  nskip=2 nsamp=2000 ep=400 ext='--grid_ext 150:10 300:20' (Sun Jul 12 12:55:54 EDT 2026)
+[train] tag=ks_kan_fourier_s1 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1694 train pairs (17 trajs) / 306 test pairs (3 trajs) — no trajectory straddles the split
+[train] params: 788,993 (branch 197,504 / trunk 591,488 / embed 0)
+[train] ep    0  train 0.86032  val 0.82638  grid=5  <- saved
+[train] ep    1  train 0.45382  val 0.70417  grid=5  <- saved
+[train] ep    2  train 0.31977  val 0.67730  grid=5  <- saved
+[train] ep    3  train 0.25297  val 0.64014  grid=5  <- saved
+[train] ep    4  train 0.21030  val 0.62309  grid=5  <- saved
+[train] ep    5  train 0.18742  val 0.61016  grid=5  <- saved
+[train] ep    6  train 0.17126  val 0.59690  grid=5  <- saved
+[train] ep    7  train 0.16342  val 0.58968  grid=5  <- saved
+[train] ep    8  train 0.14713  val 0.57501  grid=5  <- saved
+[train] ep   10  train 0.13493  val 0.58297  grid=5
+[train] ep   11  train 0.12768  val 0.57422  grid=5  <- saved
+[train] ep   12  train 0.12679  val 0.57209  grid=5  <- saved
+[train] ep   13  train 0.12542  val 0.56714  grid=5  <- saved
+[train] ep   15  train 0.12028  val 0.55736  grid=5  <- saved
+[train] ep   20  train 0.10538  val 0.55224  grid=5  <- saved
+[train] ep   24  train 0.10099  val 0.54874  grid=5  <- saved
+[train] ep   27  train 0.08988  val 0.54668  grid=5  <- saved
+[train] ep   30  train 0.09703  val 0.55058  grid=5
+[train] ep   31  train 0.09701  val 0.54528  grid=5  <- saved
+[train] ep   35  train 0.08231  val 0.54492  grid=5  <- saved
+[train] ep   36  train 0.08351  val 0.54093  grid=5  <- saved
+[train] ep   40  train 0.08327  val 0.55428  grid=5
+[train] ep   50  train 0.08050  val 0.54832  grid=5
+[train] ep   60  train 0.07408  val 0.54648  grid=5
+[train] early stop at 66 (no val improvement in 30)
+[train] best val 0.54093 @ epoch 36; wall 34s; -> runs/ks_kan_fourier_s1_v2/best.pt
+    Grid extended to G=20 (n_basis=23)

@@ -1,0 +1,40 @@
+Anaconda3 version 2024.06
+>>> ks_kan_fourier_s2_v2  nskip=2 nsamp=2000 ep=400 ext='--grid_ext 150:10 300:20' (Sun Jul 12 12:56:09 EDT 2026)
+[train] tag=ks_kan_fourier_s2 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 788,993 (branch 197,504 / trunk 591,488 / embed 0)
+[train] ep    0  train 0.90757  val 0.86872  grid=5  <- saved
+[train] ep    1  train 0.49014  val 0.77116  grid=5  <- saved
+[train] ep    2  train 0.33662  val 0.70224  grid=5  <- saved
+[train] ep    3  train 0.25864  val 0.68257  grid=5  <- saved
+[train] ep    4  train 0.22013  val 0.66434  grid=5  <- saved
+[train] ep    5  train 0.21019  val 0.64816  grid=5  <- saved
+[train] ep    6  train 0.18894  val 0.64668  grid=5  <- saved
+[train] ep    7  train 0.16642  val 0.63617  grid=5  <- saved
+[train] ep    8  train 0.15397  val 0.62804  grid=5  <- saved
+[train] ep    9  train 0.14654  val 0.62407  grid=5  <- saved
+[train] ep   10  train 0.13853  val 0.61680  grid=5  <- saved
+[train] ep   11  train 0.13694  val 0.60816  grid=5  <- saved
+[train] ep   14  train 0.12697  val 0.60762  grid=5  <- saved
+[train] ep   15  train 0.12631  val 0.60213  grid=5  <- saved
+[train] ep   16  train 0.11646  val 0.60173  grid=5  <- saved
+[train] ep   18  train 0.10776  val 0.59392  grid=5  <- saved
+[train] ep   20  train 0.11634  val 0.59169  grid=5  <- saved
+[train] ep   22  train 0.11036  val 0.58940  grid=5  <- saved
+[train] ep   24  train 0.11644  val 0.58787  grid=5  <- saved
+[train] ep   25  train 0.10318  val 0.58542  grid=5  <- saved
+[train] ep   30  train 0.09615  val 0.58597  grid=5
+[train] ep   31  train 0.09483  val 0.58369  grid=5  <- saved
+[train] ep   32  train 0.10228  val 0.58207  grid=5  <- saved
+[train] ep   33  train 0.09393  val 0.57676  grid=5  <- saved
+[train] ep   40  train 0.08571  val 0.57837  grid=5
+[train] ep   41  train 0.08651  val 0.57664  grid=5  <- saved
+[train] ep   42  train 0.08734  val 0.57392  grid=5  <- saved
+[train] ep   50  train 0.08080  val 0.57716  grid=5
+[train] ep   60  train 0.08107  val 0.57495  grid=5
+[train] ep   70  train 0.07807  val 0.58322  grid=5
+[train] early stop at 72 (no val improvement in 30)
+[train] best val 0.57392 @ epoch 42; wall 37s; -> runs/ks_kan_fourier_s2_v2/best.pt
+    Grid extended to G=20 (n_basis=23)

@@ -1,0 +1,36 @@
+Anaconda3 version 2024.06
+torch 2.13.0+cpu on CPU
+>>> ks_mlp_chebyshev_s2  (Sun Jul 12 03:00:32 EDT 2026)
+[train] tag=ks_mlp_chebyshev_s2 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1605 train pairs (16 trajs) / 395 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 255,489 (branch 197,504 / trunk 57,984 / embed 0)
+[train] ep    0  train 0.90382  val 0.93088  grid=0  <- saved
+[train] ep    1  train 0.68354  val 0.88734  grid=0  <- saved
+[train] ep    2  train 0.56241  val 0.85630  grid=0  <- saved
+[train] ep    3  train 0.46998  val 0.84263  grid=0  <- saved
+[train] ep    4  train 0.40677  val 0.82916  grid=0  <- saved
+[train] ep    5  train 0.35857  val 0.81843  grid=0  <- saved
+[train] ep    6  train 0.31718  val 0.81079  grid=0  <- saved
+[train] ep    7  train 0.28224  val 0.80130  grid=0  <- saved
+[train] ep    8  train 0.25398  val 0.79321  grid=0  <- saved
+[train] ep   10  train 0.21189  val 0.79011  grid=0  <- saved
+[train] ep   14  train 0.16406  val 0.78715  grid=0  <- saved
+[train] ep   15  train 0.16218  val 0.78700  grid=0  <- saved
+[train] ep   17  train 0.14680  val 0.78362  grid=0  <- saved
+[train] ep   20  train 0.12062  val 0.78710  grid=0
+[train] ep   30  train 0.09839  val 0.78839  grid=0
+[train] ep   40  train 0.09939  val 0.79414  grid=0
+[train] early stop at 47 (no val improvement in 30)
+[train] best val 0.78362 @ epoch 17; wall 5s; -> runs/ks_mlp_chebyshev_s2/best.pt
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1605 train pairs (16 trajs) / 395 test pairs (4 trajs) — no trajectory straddles the split
+[eval] ks_mlp_chebyshev_s2  one-step rel-L2 = 0.7836
+[fig] wrote figs/spacetime_ks_mlp_chebyshev_s2.pdf/.png
+[fig] wrote figs/rollout_error_ks_mlp_chebyshev_s2.pdf/.png
+[fig] wrote figs/spectrum_ks_mlp_chebyshev_s2.pdf/.png
+[eval] ks_mlp_chebyshev_s2  VPT = 0.100 (time units)
+[eval] wrote runs/ks_mlp_chebyshev_s2/eval.json
+<<< ks_mlp_chebyshev_s2 done (Sun Jul 12 03:01:07 EDT 2026)

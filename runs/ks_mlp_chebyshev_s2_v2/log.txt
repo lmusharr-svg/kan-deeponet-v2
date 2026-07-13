@@ -1,0 +1,23 @@
+[train] tag=ks_mlp_chebyshev_s2 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 255,489 (branch 197,504 / trunk 57,984 / embed 0)
+[train] ep    0  train 0.90824  val 0.93417  grid=0  <- saved
+[train] ep    1  train 0.71655  val 0.88506  grid=0  <- saved
+[train] ep    2  train 0.58302  val 0.85873  grid=0  <- saved
+[train] ep    3  train 0.49619  val 0.83975  grid=0  <- saved
+[train] ep    4  train 0.42112  val 0.82452  grid=0  <- saved
+[train] ep    5  train 0.35940  val 0.81596  grid=0  <- saved
+[train] ep    6  train 0.31348  val 0.80902  grid=0  <- saved
+[train] ep    7  train 0.27378  val 0.80116  grid=0  <- saved
+[train] ep    8  train 0.24401  val 0.79903  grid=0  <- saved
+[train] ep    9  train 0.22433  val 0.79790  grid=0  <- saved
+[train] ep   10  train 0.20558  val 0.79524  grid=0  <- saved
+[train] ep   11  train 0.18368  val 0.79521  grid=0  <- saved
+[train] ep   12  train 0.17255  val 0.79426  grid=0  <- saved
+[train] ep   20  train 0.11261  val 0.79843  grid=0
+[train] ep   30  train 0.08966  val 0.80280  grid=0
+[train] ep   40  train 0.07843  val 0.79981  grid=0
+[train] early stop at 42 (no val improvement in 30)
+[train] best val 0.79426 @ epoch 12; wall 6s; -> runs/ks_mlp_chebyshev_s2_v2/best.pt

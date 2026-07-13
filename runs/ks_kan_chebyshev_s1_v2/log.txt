@@ -1,0 +1,34 @@
+[train] tag=ks_kan_chebyshev_s1 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1694 train pairs (17 trajs) / 306 test pairs (3 trajs) — no trajectory straddles the split
+[train] params: 715,265 (branch 197,504 / trunk 517,760 / embed 0)
+[train] ep    0  train 0.86801  val 0.81350  grid=5  <- saved
+[train] ep    1  train 0.43245  val 0.69524  grid=5  <- saved
+[train] ep    2  train 0.29635  val 0.64797  grid=5  <- saved
+[train] ep    3  train 0.23450  val 0.62700  grid=5  <- saved
+[train] ep    4  train 0.20282  val 0.61426  grid=5  <- saved
+[train] ep    5  train 0.17616  val 0.60383  grid=5  <- saved
+[train] ep    6  train 0.15651  val 0.60209  grid=5  <- saved
+[train] ep    7  train 0.14823  val 0.58234  grid=5  <- saved
+[train] ep   10  train 0.12533  val 0.57654  grid=5  <- saved
+[train] ep   11  train 0.11847  val 0.57499  grid=5  <- saved
+[train] ep   12  train 0.11606  val 0.57221  grid=5  <- saved
+[train] ep   13  train 0.10919  val 0.57043  grid=5  <- saved
+[train] ep   14  train 0.11721  val 0.56235  grid=5  <- saved
+[train] ep   16  train 0.11441  val 0.56151  grid=5  <- saved
+[train] ep   17  train 0.10460  val 0.56090  grid=5  <- saved
+[train] ep   20  train 0.10840  val 0.55028  grid=5  <- saved
+[train] ep   27  train 0.10068  val 0.54951  grid=5  <- saved
+[train] ep   30  train 0.08790  val 0.55192  grid=5
+[train] ep   33  train 0.09220  val 0.54933  grid=5  <- saved
+[train] ep   36  train 0.09080  val 0.54507  grid=5  <- saved
+[train] ep   40  train 0.08443  val 0.54607  grid=5
+[train] ep   43  train 0.08564  val 0.54498  grid=5  <- saved
+[train] ep   44  train 0.07997  val 0.54447  grid=5  <- saved
+[train] ep   48  train 0.07914  val 0.54189  grid=5  <- saved
+[train] ep   50  train 0.08185  val 0.54802  grid=5
+[train] ep   60  train 0.08479  val 0.55300  grid=5
+[train] ep   70  train 0.07296  val 0.55323  grid=5
+[train] early stop at 78 (no val improvement in 30)
+[train] best val 0.54189 @ epoch 48; wall 42s; -> runs/ks_kan_chebyshev_s1_v2/best.pt

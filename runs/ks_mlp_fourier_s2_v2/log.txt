@@ -1,0 +1,22 @@
+[train] tag=ks_mlp_fourier_s2 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 263,681 (branch 197,504 / trunk 66,176 / embed 0)
+[train] ep    0  train 0.92200  val 0.96229  grid=0  <- saved
+[train] ep    1  train 0.71999  val 0.89313  grid=0  <- saved
+[train] ep    2  train 0.57274  val 0.86967  grid=0  <- saved
+[train] ep    3  train 0.47018  val 0.84108  grid=0  <- saved
+[train] ep    4  train 0.39487  val 0.82246  grid=0  <- saved
+[train] ep    5  train 0.33929  val 0.80755  grid=0  <- saved
+[train] ep    6  train 0.30061  val 0.80120  grid=0  <- saved
+[train] ep    7  train 0.26203  val 0.79657  grid=0  <- saved
+[train] ep    8  train 0.22970  val 0.78998  grid=0  <- saved
+[train] ep    9  train 0.20642  val 0.78842  grid=0  <- saved
+[train] ep   10  train 0.18579  val 0.78195  grid=0  <- saved
+[train] ep   12  train 0.15510  val 0.77945  grid=0  <- saved
+[train] ep   20  train 0.10510  val 0.78429  grid=0
+[train] ep   30  train 0.07948  val 0.78431  grid=0
+[train] ep   40  train 0.07158  val 0.78263  grid=0
+[train] early stop at 42 (no val improvement in 30)
+[train] best val 0.77945 @ epoch 12; wall 6s; -> runs/ks_mlp_fourier_s2_v2/best.pt

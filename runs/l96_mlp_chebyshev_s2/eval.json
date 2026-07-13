@@ -1,0 +1,6 @@
+{
+  "tag": "l96_mlp_chebyshev_s2",
+  "onestep_rel_l2": 0.36026614904403687,
+  "valid_prediction_time": 0.02,
+  "rollout_steps": 20
+}

@@ -1,0 +1,45 @@
+Anaconda3 version 2024.06
+torch 2.13.0+cpu on CPU
+>>> darcy_kan_fourier_s0  (Sun Jul 12 03:17:00 EDT 2026)
+[train] tag=darcy_kan_fourier_s0 device=cpu
+  Darcy: solved 50/2000
+  Darcy: solved 100/2000
+  Darcy: solved 150/2000
+  Darcy: solved 200/2000
+  Darcy: solved 250/2000
+  Darcy: solved 300/2000
+  Darcy: solved 350/2000
+  Darcy: solved 400/2000
+  Darcy: solved 450/2000
+  Darcy: solved 500/2000
+  Darcy: solved 550/2000
+  Darcy: solved 600/2000
+  Darcy: solved 650/2000
+  Darcy: solved 700/2000
+  Darcy: solved 750/2000
+  Darcy: solved 800/2000
+  Darcy: solved 850/2000
+  Darcy: solved 900/2000
+  Darcy: solved 950/2000
+  Darcy: solved 1000/2000
+  Darcy: solved 1050/2000
+  Darcy: solved 1100/2000
+  Darcy: solved 1150/2000
+  Darcy: solved 1200/2000
+  Darcy: solved 1250/2000
+  Darcy: solved 1300/2000
+  Darcy: solved 1350/2000
+  Darcy: solved 1400/2000
+  Darcy: solved 1450/2000
+  Darcy: solved 1500/2000
+  Darcy: solved 1550/2000
+  Darcy: solved 1600/2000
+  Darcy: solved 1650/2000
+  Darcy: solved 1700/2000
+  Darcy: solved 1750/2000
+  Darcy: solved 1800/2000
+  Darcy: solved 1850/2000
+  Darcy: solved 1900/2000
+  Darcy: solved 1950/2000
+  Darcy: solved 2000/2000
+[train] params: 773,761 (branch 181,120 / trunk 592,640 / embed 0)

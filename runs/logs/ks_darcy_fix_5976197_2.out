@@ -1,0 +1,101 @@
+Anaconda3 version 2024.06
+>>> ks_mlp_none_s2  nskip=3 nsamples=2000 epochs=300  (Sun Jul 12 03:38:16 EDT 2026)
+[train] tag=ks_mlp_none_s2 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1692 train pairs (17 trajs) / 308 test pairs (3 trajs) — no trajectory straddles the split
+[train] params: 247,297 (branch 197,504 / trunk 49,792 / embed 0)
+[train] ep    0  train 0.99834  val 0.99959  grid=0  <- saved
+[train] ep    4  train 0.99036  val 0.99928  grid=0  <- saved
+[train] ep    5  train 0.98895  val 0.99869  grid=0  <- saved
+[train] ep    7  train 0.98784  val 0.99846  grid=0  <- saved
+[train] ep    8  train 0.98586  val 0.99740  grid=0  <- saved
+[train] ep    9  train 0.98515  val 0.99671  grid=0  <- saved
+[train] ep   10  train 0.98437  val 0.99813  grid=0
+[train] ep   11  train 0.98457  val 0.99597  grid=0  <- saved
+[train] ep   12  train 0.98221  val 0.99317  grid=0  <- saved
+[train] ep   14  train 0.97880  val 0.99313  grid=0  <- saved
+[train] ep   20  train 0.97402  val 0.99284  grid=0  <- saved
+[train] ep   21  train 0.97500  val 0.99281  grid=0  <- saved
+[train] ep   23  train 0.97511  val 0.99048  grid=0  <- saved
+[train] ep   24  train 0.97331  val 0.98955  grid=0  <- saved
+[train] ep   26  train 0.97464  val 0.98945  grid=0  <- saved
+[train] ep   27  train 0.97100  val 0.98786  grid=0  <- saved
+[train] ep   29  train 0.97103  val 0.98540  grid=0  <- saved
+[train] ep   30  train 0.96895  val 0.98900  grid=0
+[train] ep   31  train 0.96814  val 0.98408  grid=0  <- saved
+[train] ep   33  train 0.96515  val 0.98124  grid=0  <- saved
+[train] ep   34  train 0.95970  val 0.97951  grid=0  <- saved
+[train] ep   35  train 0.95647  val 0.97930  grid=0  <- saved
+[train] ep   40  train 0.95047  val 0.97384  grid=0  <- saved
+[train] ep   43  train 0.93682  val 0.97286  grid=0  <- saved
+[train] ep   44  train 0.93462  val 0.97193  grid=0  <- saved
+[train] ep   45  train 0.93204  val 0.96911  grid=0  <- saved
+[train] ep   50  train 0.92538  val 0.97023  grid=0
+[train] ep   51  train 0.92220  val 0.96786  grid=0  <- saved
+[train] ep   56  train 0.91091  val 0.96607  grid=0  <- saved
+[train] ep   57  train 0.90852  val 0.96470  grid=0  <- saved
+[train] ep   60  train 0.90465  val 0.96192  grid=0  <- saved
+[train] ep   61  train 0.90019  val 0.96181  grid=0  <- saved
+[train] ep   62  train 0.90268  val 0.96061  grid=0  <- saved
+[train] ep   67  train 0.89262  val 0.95955  grid=0  <- saved
+[train] ep   68  train 0.89071  val 0.95851  grid=0  <- saved
+[train] ep   69  train 0.89177  val 0.95605  grid=0  <- saved
+[train] ep   70  train 0.88979  val 0.96102  grid=0
+[train] ep   75  train 0.87885  val 0.95342  grid=0  <- saved
+[train] ep   80  train 0.87744  val 0.95544  grid=0
+[train] ep   90  train 0.86385  val 0.95781  grid=0
+[train] ep   98  train 0.85113  val 0.95295  grid=0  <- saved
+[train] ep   99  train 0.85077  val 0.95164  grid=0  <- saved
+[train] ep  100  train 0.84887  val 0.95496  grid=0
+[train] ep  106  train 0.84449  val 0.95142  grid=0  <- saved
+[train] ep  110  train 0.84130  val 0.94959  grid=0  <- saved
+[train] ep  111  train 0.84020  val 0.94913  grid=0  <- saved
+[train] ep  114  train 0.83906  val 0.94703  grid=0  <- saved
+[train] ep  120  train 0.83692  val 0.94912  grid=0
+[train] ep  121  train 0.83668  val 0.94402  grid=0  <- saved
+[train] ep  124  train 0.83179  val 0.94358  grid=0  <- saved
+[train] ep  130  train 0.82969  val 0.94345  grid=0  <- saved
+[train] ep  134  train 0.82636  val 0.94116  grid=0  <- saved
+[train] ep  138  train 0.82438  val 0.94056  grid=0  <- saved
+[train] ep  139  train 0.82473  val 0.93939  grid=0  <- saved
+[train] ep  140  train 0.82611  val 0.94277  grid=0
+[train] ep  141  train 0.82395  val 0.93809  grid=0  <- saved
+[train] ep  142  train 0.81993  val 0.93558  grid=0  <- saved
+[train] ep  149  train 0.81650  val 0.93501  grid=0  <- saved
+[train] ep  150  train 0.81558  val 0.93615  grid=0
+[train] ep  151  train 0.81367  val 0.93093  grid=0  <- saved
+[train] ep  152  train 0.81175  val 0.92970  grid=0  <- saved
+[train] ep  154  train 0.81004  val 0.92736  grid=0  <- saved
+[train] ep  157  train 0.80563  val 0.92470  grid=0  <- saved
+[train] ep  158  train 0.80415  val 0.92375  grid=0  <- saved
+[train] ep  160  train 0.80539  val 0.92504  grid=0
+[train] ep  163  train 0.80380  val 0.92216  grid=0  <- saved
+[train] ep  165  train 0.79233  val 0.92200  grid=0  <- saved
+[train] ep  170  train 0.79945  val 0.92320  grid=0
+[train] ep  171  train 0.79457  val 0.91938  grid=0  <- saved
+[train] ep  172  train 0.78998  val 0.91897  grid=0  <- saved
+[train] ep  179  train 0.78071  val 0.91845  grid=0  <- saved
+[train] ep  180  train 0.78224  val 0.92089  grid=0
+[train] ep  181  train 0.77888  val 0.91643  grid=0  <- saved
+[train] ep  187  train 0.77473  val 0.91635  grid=0  <- saved
+[train] ep  188  train 0.77038  val 0.91633  grid=0  <- saved
+[train] ep  189  train 0.76803  val 0.91550  grid=0  <- saved
+[train] ep  190  train 0.76813  val 0.91883  grid=0
+[train] ep  193  train 0.76726  val 0.91454  grid=0  <- saved
+[train] ep  195  train 0.76867  val 0.91336  grid=0  <- saved
+[train] ep  200  train 0.76213  val 0.91499  grid=0
+[train] ep  210  train 0.74996  val 0.91723  grid=0
+[train] ep  220  train 0.74532  val 0.91710  grid=0
+[train] early stop at 225 (no val improvement in 30)
+[train] best val 0.91336 @ epoch 195; wall 29s; -> runs/ks_mlp_none_s2/best.pt
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1692 train pairs (17 trajs) / 308 test pairs (3 trajs) — no trajectory straddles the split
+[eval] ks_mlp_none_s2  one-step rel-L2 = 0.9134
+[fig] wrote figs/spacetime_ks_mlp_none_s2.pdf/.png
+[fig] wrote figs/rollout_error_ks_mlp_none_s2.pdf/.png
+[fig] wrote figs/spectrum_ks_mlp_none_s2.pdf/.png
+[eval] ks_mlp_none_s2  VPT = 0.030 (time units)
+[eval] wrote runs/ks_mlp_none_s2/eval.json
+<<< ks_mlp_none_s2 done (Sun Jul 12 03:39:31 EDT 2026)

@@ -1,0 +1,21 @@
+{
+  "pde": "burgers",
+  "trunk": "mlp",
+  "embedding": "fourier",
+  "n_samples": 4000,
+  "n_x": 64,
+  "n_t": 50,
+  "nu": 0.008,
+  "latent_dim": 128,
+  "kan_grid": 6,
+  "grid_ext": [],
+  "n_freq": 32,
+  "sigma": 5.0,
+  "epochs": 300,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 40,
+  "seed": 0,
+  "device": "cpu"
+}

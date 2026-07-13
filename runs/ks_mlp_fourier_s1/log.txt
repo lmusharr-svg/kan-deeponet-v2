@@ -1,0 +1,49 @@
+[train] tag=ks_mlp_fourier_s1 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1698 train pairs (17 trajs) / 302 test pairs (3 trajs) — no trajectory straddles the split
+[train] params: 263,681 (branch 197,504 / trunk 66,176 / embed 0)
+[train] ep    0  train 0.92053  val 0.96355  grid=0  <- saved
+[train] ep    1  train 0.74753  val 0.89714  grid=0  <- saved
+[train] ep    2  train 0.60838  val 0.83825  grid=0  <- saved
+[train] ep    3  train 0.50614  val 0.82074  grid=0  <- saved
+[train] ep    4  train 0.42436  val 0.81078  grid=0  <- saved
+[train] ep    5  train 0.36271  val 0.79343  grid=0  <- saved
+[train] ep    6  train 0.31113  val 0.78660  grid=0  <- saved
+[train] ep    7  train 0.26773  val 0.78002  grid=0  <- saved
+[train] ep   10  train 0.19011  val 0.78543  grid=0
+[train] ep   20  train 0.10236  val 0.78263  grid=0
+[train] ep   21  train 0.10200  val 0.77883  grid=0  <- saved
+[train] ep   24  train 0.08869  val 0.77859  grid=0  <- saved
+[train] ep   26  train 0.08063  val 0.77803  grid=0  <- saved
+[train] ep   29  train 0.08278  val 0.77770  grid=0  <- saved
+[train] ep   30  train 0.08276  val 0.77677  grid=0  <- saved
+[train] ep   31  train 0.07829  val 0.77622  grid=0  <- saved
+[train] ep   34  train 0.07416  val 0.77608  grid=0  <- saved
+[train] ep   35  train 0.07132  val 0.77597  grid=0  <- saved
+[train] ep   36  train 0.06745  val 0.77591  grid=0  <- saved
+[train] ep   37  train 0.06663  val 0.77435  grid=0  <- saved
+[train] ep   40  train 0.06259  val 0.77537  grid=0
+[train] ep   44  train 0.06002  val 0.77107  grid=0  <- saved
+[train] ep   46  train 0.06236  val 0.76904  grid=0  <- saved
+[train] ep   50  train 0.05732  val 0.77041  grid=0
+[train] ep   56  train 0.05414  val 0.76768  grid=0  <- saved
+[train] ep   60  train 0.04831  val 0.76721  grid=0  <- saved
+[train] ep   70  train 0.04989  val 0.76848  grid=0
+[train] ep   72  train 0.04479  val 0.76599  grid=0  <- saved
+[train] ep   78  train 0.04445  val 0.76507  grid=0  <- saved
+[train] ep   80  train 0.04515  val 0.76754  grid=0
+[train] ep   89  train 0.04026  val 0.76448  grid=0  <- saved
+[train] ep   90  train 0.04273  val 0.76559  grid=0
+[train] ep   93  train 0.04038  val 0.76341  grid=0  <- saved
+[train] ep  100  train 0.03730  val 0.76630  grid=0
+[train] ep  110  train 0.03484  val 0.76403  grid=0
+[train] ep  111  train 0.03583  val 0.76323  grid=0  <- saved
+[train] ep  120  train 0.03317  val 0.76402  grid=0
+[train] ep  122  train 0.03250  val 0.76321  grid=0  <- saved
+[train] ep  129  train 0.03204  val 0.76306  grid=0  <- saved
+[train] ep  130  train 0.03241  val 0.76398  grid=0
+[train] ep  140  train 0.02859  val 0.76576  grid=0
+[train] ep  150  train 0.02405  val 0.76461  grid=0
+[train] early stop at 159 (no val improvement in 30)
+[train] best val 0.76306 @ epoch 129; wall 22s; -> runs/ks_mlp_fourier_s1/best.pt

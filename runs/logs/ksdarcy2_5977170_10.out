@@ -1,0 +1,35 @@
+Anaconda3 version 2024.06
+>>> ks_kan_none_s1_v2  nskip=2 nsamp=2000 ep=400 ext='--grid_ext 150:10 300:20' (Sun Jul 12 12:55:25 EDT 2026)
+[train] tag=ks_kan_none_s1 device=cpu
+  KS: generating 20 trajectories x 200 steps...
+  KS: 2000 pairs from 20 trajectories
+  [split] group-aware: 1694 train pairs (17 trajs) / 306 test pairs (3 trajs) — no trajectory straddles the split
+[train] params: 641,537 (branch 197,504 / trunk 444,032 / embed 0)
+[train] ep    0  train 1.05992  val 1.00392  grid=5  <- saved
+[train] ep    1  train 0.96824  val 0.99584  grid=5  <- saved
+[train] ep    2  train 0.94645  val 0.97348  grid=5  <- saved
+[train] ep    3  train 0.89660  val 0.95282  grid=5  <- saved
+[train] ep    4  train 0.84892  val 0.92019  grid=5  <- saved
+[train] ep    5  train 0.80273  val 0.90771  grid=5  <- saved
+[train] ep    6  train 0.76272  val 0.90245  grid=5  <- saved
+[train] ep    7  train 0.74092  val 0.88682  grid=5  <- saved
+[train] ep    8  train 0.68029  val 0.86412  grid=5  <- saved
+[train] ep    9  train 0.62729  val 0.84507  grid=5  <- saved
+[train] ep   10  train 0.58780  val 0.82376  grid=5  <- saved
+[train] ep   11  train 0.55683  val 0.81429  grid=5  <- saved
+[train] ep   12  train 0.51814  val 0.75917  grid=5  <- saved
+[train] ep   15  train 0.44709  val 0.73944  grid=5  <- saved
+[train] ep   17  train 0.41874  val 0.71697  grid=5  <- saved
+[train] ep   20  train 0.36574  val 0.71208  grid=5  <- saved
+[train] ep   22  train 0.33667  val 0.70659  grid=5  <- saved
+[train] ep   25  train 0.30983  val 0.69821  grid=5  <- saved
+[train] ep   26  train 0.30332  val 0.69630  grid=5  <- saved
+[train] ep   27  train 0.29036  val 0.68412  grid=5  <- saved
+[train] ep   30  train 0.27686  val 0.69496  grid=5
+[train] ep   31  train 0.27964  val 0.68342  grid=5  <- saved
+[train] ep   40  train 0.22674  val 0.70078  grid=5
+[train] ep   50  train 0.21716  val 0.70366  grid=5
+[train] ep   60  train 0.19169  val 0.70526  grid=5
+[train] early stop at 61 (no val improvement in 30)
+[train] best val 0.68342 @ epoch 31; wall 77s; -> runs/ks_kan_none_s1_v2/best.pt
+    Grid extended to G=20 (n_basis=23)

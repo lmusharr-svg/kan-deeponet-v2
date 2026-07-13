@@ -1,0 +1,72 @@
+Anaconda3 version 2024.06
+>>> l96_mlp_fourier_s2  (Sun Jul 12 15:46:32 EDT 2026)
+[train] tag=l96_mlp_fourier_s2 device=cpu
+  L96: generating 20 trajectories x 200 steps...
+  L96: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[train] params: 241,153 (branch 174,976 / trunk 66,176 / embed 0)
+[train] ep    0  train 0.93314  val 0.89959  grid=0  <- saved
+[train] ep    1  train 0.76388  val 0.81497  grid=0  <- saved
+[train] ep    2  train 0.64440  val 0.74870  grid=0  <- saved
+[train] ep    3  train 0.55407  val 0.68967  grid=0  <- saved
+[train] ep    4  train 0.48089  val 0.65285  grid=0  <- saved
+[train] ep    5  train 0.40952  val 0.59990  grid=0  <- saved
+[train] ep    6  train 0.34414  val 0.54591  grid=0  <- saved
+[train] ep    7  train 0.28173  val 0.48992  grid=0  <- saved
+[train] ep    8  train 0.22856  val 0.45788  grid=0  <- saved
+[train] ep    9  train 0.18884  val 0.42804  grid=0  <- saved
+[train] ep   10  train 0.14902  val 0.41022  grid=0  <- saved
+[train] ep   11  train 0.12902  val 0.39075  grid=0  <- saved
+[train] ep   12  train 0.11360  val 0.38358  grid=0  <- saved
+[train] ep   13  train 0.10606  val 0.37173  grid=0  <- saved
+[train] ep   15  train 0.09113  val 0.36554  grid=0  <- saved
+[train] ep   17  train 0.07870  val 0.36155  grid=0  <- saved
+[train] ep   19  train 0.07407  val 0.35944  grid=0  <- saved
+[train] ep   20  train 0.06837  val 0.35575  grid=0  <- saved
+[train] ep   22  train 0.06637  val 0.35191  grid=0  <- saved
+[train] ep   26  train 0.06335  val 0.35126  grid=0  <- saved
+[train] ep   27  train 0.06523  val 0.34962  grid=0  <- saved
+[train] ep   30  train 0.05789  val 0.34943  grid=0  <- saved
+[train] ep   32  train 0.05650  val 0.34663  grid=0  <- saved
+[train] ep   36  train 0.05497  val 0.34624  grid=0  <- saved
+[train] ep   39  train 0.05399  val 0.34566  grid=0  <- saved
+[train] ep   40  train 0.05160  val 0.34177  grid=0  <- saved
+[train] ep   45  train 0.04899  val 0.34001  grid=0  <- saved
+[train] ep   50  train 0.04760  val 0.34316  grid=0
+[train] ep   51  train 0.04648  val 0.33932  grid=0  <- saved
+[train] ep   60  train 0.04753  val 0.34026  grid=0
+[train] ep   63  train 0.04618  val 0.33887  grid=0  <- saved
+[train] ep   64  train 0.04625  val 0.33882  grid=0  <- saved
+[train] ep   70  train 0.04405  val 0.34120  grid=0
+[train] ep   74  train 0.04412  val 0.33815  grid=0  <- saved
+[train] ep   75  train 0.04273  val 0.33809  grid=0  <- saved
+[train] ep   78  train 0.04445  val 0.33760  grid=0  <- saved
+[train] ep   80  train 0.04265  val 0.33701  grid=0  <- saved
+[train] ep   83  train 0.03932  val 0.33617  grid=0  <- saved
+[train] ep   84  train 0.03788  val 0.33606  grid=0  <- saved
+[train] ep   90  train 0.04204  val 0.33618  grid=0
+[train] ep  100  train 0.03840  val 0.33678  grid=0
+[train] ep  101  train 0.03681  val 0.33373  grid=0  <- saved
+[train] ep  110  train 0.03581  val 0.33542  grid=0
+[train] ep  120  train 0.03370  val 0.33446  grid=0
+[train] ep  128  train 0.03480  val 0.33326  grid=0  <- saved
+[train] ep  130  train 0.03470  val 0.33584  grid=0
+[train] ep  134  train 0.03196  val 0.33321  grid=0  <- saved
+[train] ep  140  train 0.02995  val 0.33369  grid=0
+[train] ep  150  train 0.02922  val 0.33593  grid=0
+[train] ep  153  train 0.02841  val 0.33254  grid=0  <- saved
+[train] ep  160  train 0.02809  val 0.33418  grid=0
+[train] ep  170  train 0.02669  val 0.33636  grid=0
+[train] ep  180  train 0.02541  val 0.33421  grid=0
+[train] early stop at 183 (no val improvement in 30)
+[train] best val 0.33254 @ epoch 153; wall 22s; -> runs/l96_mlp_fourier_s2/best.pt
+  L96: generating 20 trajectories x 200 steps...
+  L96: 2000 pairs from 20 trajectories
+  [split] group-aware: 1612 train pairs (16 trajs) / 388 test pairs (4 trajs) — no trajectory straddles the split
+[eval] l96_mlp_fourier_s2  one-step rel-L2 = 0.3325
+[fig] wrote figs/spacetime_l96_mlp_fourier_s2.pdf/.png
+[fig] wrote figs/rollout_error_l96_mlp_fourier_s2.pdf/.png
+[fig] wrote figs/spectrum_l96_mlp_fourier_s2.pdf/.png
+[eval] l96_mlp_fourier_s2  VPT = 0.020 (time units)
+[eval] wrote runs/l96_mlp_fourier_s2/eval.json
+<<< l96_mlp_fourier_s2 done (Sun Jul 12 15:47:05 EDT 2026)
